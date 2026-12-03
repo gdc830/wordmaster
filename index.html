@@ -1,0 +1,2483 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#1F4FD8">
+<meta name="mobile-web-app-capable" content="yes">
+<title>워드마스터 암기장</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:wght@500;600&display=swap">
+<style>
+/* Layout: one-screen flashcard app. DAY strip on top, card in the middle, actions pinned to the bottom. */
+:root{
+  --bg:#EEF1F6; --surface:#FFFFFF; --ink:#16202E; --muted:#5B6778; --line:#D8DEE8;
+  --accent:#1F4FD8; --accent-ink:#FFFFFF; --accent-soft:#E3EAFB;
+  --good:#17784B; --good-soft:#DDF3E8; --bad:#C0392B; --bad-soft:#FBE4E0;
+  --f-body:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
+  --f-word:'Source Serif 4',Georgia,'Times New Roman',serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E131C; --surface:#171E2B; --ink:#E7ECF4; --muted:#9AA6BA; --line:#2A3448;
+  --accent:#86A8FF; --accent-ink:#0B1220; --accent-soft:#1D2A4A;
+  --good:#58CB93; --good-soft:#15332A; --bad:#FF8B7C; --bad-soft:#3A201E; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E131C; --surface:#171E2B; --ink:#E7ECF4; --muted:#9AA6BA; --line:#2A3448;
+  --accent:#86A8FF; --accent-ink:#0B1220; --accent-soft:#1D2A4A;
+  --good:#58CB93; --good-soft:#15332A; --bad:#FF8B7C; --bad-soft:#3A201E; color-scheme:dark}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  -webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+#app{max-width:560px;height:100%;margin:0 auto;display:flex;flex-direction:column;gap:10px;padding-block:10px}
+
+/* top: brand + DAY strip */
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:2px 2px 0}
+.brand b{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.brand span{font-size:12px;color:var(--muted)}
+.strip-wrap{display:flex;align-items:center;gap:6px;min-width:0}
+.nav{flex:none;width:32px;height:52px;border:1px solid var(--line);background:var(--surface);border-radius:8px;font-size:20px;line-height:1;color:var(--muted)}
+.strip{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:2px}
+.strip::-webkit-scrollbar{display:none}
+.chip{flex:none;scroll-snap-align:center;position:relative;min-width:52px;height:48px;border:1px solid var(--line);background:var(--surface);
+  border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1.1}
+.chip small{font-size:9.5px;letter-spacing:.08em;color:var(--muted);font-weight:500}
+.chip b{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip[aria-pressed="true"] small{color:inherit;opacity:.85}
+.chip.done::after{content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--good)}
+.chip.done[aria-pressed="true"]::after{background:var(--accent-ink)}
+
+/* main */
+main{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;overflow-y:auto;padding:2px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.hd h1{margin:0;font-size:28px;line-height:1.1;letter-spacing:-.02em;font-weight:700}
+.hd p{margin:0;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+.sec-label{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
+
+.opts{display:flex;flex-direction:column;gap:2px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer}
+.opt span{font-size:15px}
+.opt small{display:block;color:var(--muted);font-size:12px}
+.opt input{appearance:none;flex:none;width:44px;height:26px;border-radius:13px;background:var(--line);position:relative;transition:background .15s;cursor:pointer;margin:0}
+.opt input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+.opt input:checked{background:var(--accent)}
+.opt input:checked::after{transform:translateX(18px)}
+
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mode{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:16px;min-height:132px;border-radius:14px;
+  border:1.5px solid var(--accent);background:var(--accent-soft);min-width:0}
+.mode:active{transform:scale(.98)}
+.mode strong{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.mode .flow{font-size:13px;color:var(--muted);line-height:1.45}
+.mode .flow em{font-style:normal;color:var(--ink);font-weight:500}
+.mode .eg{margin-top:auto;font-size:12px;color:var(--accent);font-weight:500}
+@media (max-width:380px){.modes{grid-template-columns:1fr}.mode{min-height:0}}
+
+details.list{background:var(--surface);border:1px solid var(--line);border-radius:14px}
+details.list summary{padding:14px 16px;font-size:14px;font-weight:500;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+details.list summary::after{content:"+";color:var(--muted)}
+details.list[open] summary::after{content:"−"}
+details.list summary::-webkit-details-marker{display:none}
+.wl{margin:0;padding:0 16px 12px;list-style:none;display:grid;gap:0}
+.wl li{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1.4fr);gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.wl .n{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.wl .w{font-family:var(--f-word);font-weight:600;font-size:16px;overflow-wrap:anywhere}
+.wl .m{color:var(--muted);overflow-wrap:anywhere}
+
+/* study */
+.study-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ghost{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:14px;min-height:36px}
+.counts{display:flex;gap:14px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.counts b{font-size:16px;margin-left:3px}
+.counts .l b{color:var(--accent)} .counts .a b{color:var(--bad)}
+.progress{height:6px;border-radius:3px;background:var(--line);overflow:hidden;flex:none}
+.progress i{display:block;height:100%;width:0;background:var(--good);transition:width .25s}
+
+.card{flex:1;min-height:260px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.card-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-top .tag{font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.face{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;min-height:0}
+.q-word,.a-word{font-family:var(--f-word);font-weight:600;font-size:clamp(34px,10vw,46px);line-height:1.15;overflow-wrap:anywhere;letter-spacing:-.01em}
+.q-ko,.a-ko{font-size:clamp(22px,6.4vw,28px);font-weight:500;line-height:1.5;letter-spacing:-.01em}
+.q-ko .ml,.a-ko .ml{display:block}
+.q-ko .ml+.ml,.a-ko .ml+.ml{color:var(--muted);font-size:.86em}
+.answer{border-top:1.5px dashed var(--line);padding-top:14px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.answer .tag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--good)}
+.speak{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:500;font-size:15px}
+.speak svg{width:20px;height:20px;flex:none}
+.speak.on{background:var(--accent);color:var(--accent-ink)}
+.speak .ipa{font-family:var(--f-word);font-weight:600;font-size:16px}
+.note{font-size:12px;color:var(--muted)}
+
+#bar{flex:none;display:flex;gap:10px;padding-top:2px}
+.btn{flex:1;min-height:58px;border-radius:14px;border:0;font-size:18px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+.btn small{font-size:11px;font-weight:500;opacity:.85}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.again{background:var(--bad-soft);color:var(--bad);border:1.5px solid var(--bad)}
+.btn.known{background:var(--good-soft);color:var(--good);border:1.5px solid var(--good)}
+.btn.line{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.btn:active{transform:scale(.98)}
+
+/* done */
+.score{display:flex;align-items:baseline;gap:8px;justify-content:center;padding:6px 0}
+.score b{font-size:54px;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.score span{color:var(--muted);font-size:16px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--bg);border-radius:10px;padding:10px 12px;text-align:center}
+.stat b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.stat.ok b{color:var(--good)} .stat.no b{color:var(--bad)}
+.missed{list-style:none;margin:0;padding:0}
+.missed li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.missed li:first-child{border-top:0}
+.missed .t{min-width:0}
+.missed .w{font-family:var(--f-word);font-weight:600;font-size:19px;overflow-wrap:anywhere}
+.missed .m{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.missed .speak{padding:6px 12px;min-height:40px;flex:none}
+.done-actions{display:flex;flex-direction:column;gap:8px}
+.done-actions .btn{flex:none;min-height:52px;flex-direction:row;font-size:16px}
+
+.toast{flex:none;display:flex;flex-direction:column;gap:6px;padding:10px 14px;border-radius:12px;background:var(--bad-soft);border:1px solid var(--bad);font-size:13px;line-height:1.45}
+.toast[hidden],#bar[hidden]{display:none}
+.toast a{color:var(--accent);font-weight:700;text-decoration:underline;min-height:24px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<style>[hidden]{display:none!important}html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand"><b>워드마스터 수능 2000</b><span id="brandSub">DAY 1~50 · 총 2000단어</span></div>
+    <div class="strip-wrap" style="margin-top:8px">
+      <button class="nav" id="stripPrev" type="button" aria-label="이전 DAY 목록">‹</button>
+      <div class="strip" id="strip" role="group" aria-label="DAY 선택"></div>
+      <button class="nav" id="stripNext" type="button" aria-label="다음 DAY 목록">›</button>
+    </div>
+  </header>
+  <main id="main"></main>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <div id="bar"></div>
+</div>
+
+<script type="text/plain" id="words">
+#DAY 1
+provide|제공하다, 공급하다
+develop|발전하다, 개발하다
+cultural|문화의, 문화적인
+inform|알리다, 통지하다
+social|사회의, 사교적인
+improve|개선하다, 향상시키다
+individual|개인; 개인의, 개별적인
+require|요구하다, 필요로 하다
+volunteer|자원봉사자; 자원하다
+behave|행동하다, 예의 바르게 행동하다
+amount|양; 총계가 ~에 이르다
+relationship|관계
+employ|고용하다; 이용하다
+attitude|태도, 자세
+research|연구; 연구하다, 조사하다
+audience|청중, 관객
+challenge|도전; 도전하다
+influence|영향; 영향을 미치다
+material|재료, 물질; 자료
+opportunity|기회
+environment|환경
+expense|비용, 지출
+local|지역의, 현지의
+involve|포함하다, 관련시키다
+stress|스트레스; 강조하다
+therefore|그러므로, 따라서
+contain|포함하다, 담고 있다
+average|평균; 평균의; 평균을 내다
+ride|타다; 탈 것, 타기
+encourage|격려하다, 용기를 북돋우다
+determine|결정하다, 알아내다
+international|국제적인, 국제의
+consume|소비하다, 먹다
+impress|깊은 인상을 주다, 감동시키다
+object|물건, 대상; 반대하다
+available|이용 가능한, 구할 수 있는
+positive|긍정적인, 양성의
+recognize|알아보다, 인정하다
+commodity|상품, 물품
+comfort|위로, 안락; 위로하다
+#DAY 2
+emotion|감정, 정서
+amaze|깜짝 놀라게 하다
+reduce|줄이다, 감소시키다
+discover|발견하다, 알아내다
+decide|결심하다, 결정하다
+benefit|이익, 혜택; 이익을 얻다
+affect|영향을 미치다
+level|수준, 정도; 평평한
+chemistry|화학
+immediate|즉각적인, 당면한
+thus|따라서, 이와 같이
+proper|적절한, 알맞은
+performance|공연, 수행, 성과
+essence|본질, 핵심
+economic|경제의, 경제상의
+cell|세포; 감방
+focus|초점; 집중하다
+issue|쟁점, 문제; 발행하다
+participate|참여하다, 참가하다
+demand|요구; 요구하다, 수요
+occur|일어나다, 발생하다
+complex|복잡한; 복합체
+define|정의하다, 규정하다
+proud|자랑스러운, 오만한
+aware|알고 있는, 인식하는
+contact|접촉, 연락; 연락하다
+profession|직업, 전문직
+detail|세부 사항; 상세히 열거하다
+approach|접근하다; 접근(법)
+career|경력, 직업
+package|포장물, 소포; 포장하다
+disappear|사라지다
+novel|소설; 새로운, 신기한
+secure|안전한; 확보하다
+function|기능; 작동하다
+despite|~에도 불구하고
+background|배경, 배후 사정
+solution|해결책, 용액
+generate|만들어 내다, 발생시키다
+eventually|결국, 마침내
+#DAY 3
+decrease|감소하다; 감소
+recycle|재활용하다
+desire|욕구, 갈망; 바라다
+balance|균형; 균형을 맞추다
+negative|부정적인, 음성의
+follow|따르다, 뒤따라가다
+account|계좌, 설명; 설명하다, 차지하다
+publish|출판하다, 발표하다
+occasion|경우, 행사, 때
+replace|대체하다, 바꾸다
+constant|끊임없는, 변치 않는; 상수
+expert|전문가; 전문적인
+term|용어, 기간; 학기
+relieve|덜어주다, 완화하다
+describe|묘사하다, 설명하다
+congratulate|축하하다
+due|~때문인, ~로 예정된
+equipment|장비, 용품
+biology|생물학
+imagine|상상하다
+compose|작곡하다, 구성하다
+genius|천재
+reflect|반사하다, 반영하다, 곰곰 생각하다
+cause|원인; 야기하다
+frequent|빈번한; 자주 가다
+factor|요인, 요소
+extreme|극도의, 극심한; 극단
+tend|~하는 경향이 있다, 돌보다
+politics|정치, 정치학
+insist|주장하다, 고집하다
+extend|연장하다, 확장하다
+lonely|외로운, 쓸쓸한
+habitat|서식지
+mental|정신의, 마음의
+steady|꾸준한, 안정된
+exchange|교환하다; 교환, 환전
+active|활동적인, 적극적인
+species|(생물의) 종
+athletic|운동 경기의, 운동선수의
+dental|치아의, 치과의
+#DAY 4
+delight|기쁨; 매우 기쁘게 하다
+confident|자신감 있는, 확신하는
+gradually|점차, 서서히
+shadow|그림자; 그늘
+access|접근(권); 접근하다
+announce|발표하다, 알리다
+allow|허락하다, 허용하다
+firm|딱딱한, 단호한; 회사
+vary|다르다, 달라지다
+injure|부상을 입히다, 해치다
+permit|허락하다; 허가증
+response|응답, 반응
+increase|증가하다; 증가
+electricity|전기, 전력
+disabled|장애를 가진
+lack|부족, 결핍; ~이 부족하다
+possibility|가능성
+concentrate|집중하다; 농축하다
+emphasize|강조하다
+astronomy|천문학
+flood|홍수; 범람하다
+fuel|연료; 연료를 공급하다
+manufacture|제조하다; 제조
+movement|움직임, 운동
+capable|~할 수 있는, 유능한
+combine|결합하다, 합치다
+gene|유전자
+threat|위협, 협박
+victim|희생자, 피해자
+pressure|압력, 압박; 압력을 가하다
+accompany|동반하다, 동행하다
+frustrate|좌절시키다
+construct|건설하다, 구성하다
+launch|시작하다, 발사하다; 개시
+commerce|상업, 무역
+entertain|즐겁게 하다, 접대하다
+predict|예측하다
+apologize|사과하다
+sight|시력, 광경
+quantity|양, 수량
+#DAY 5
+conclude|결론짓다, 끝내다
+donate|기부하다, 기증하다
+personality|성격, 인격
+struggle|투쟁하다, 애쓰다; 노력
+advantage|장점, 이점
+variety|다양성, 여러 가지
+enable|~을 가능하게 하다
+instruction|지시, 설명(서), 가르침
+assume|추정하다, (책임을) 맡다
+attempt|시도하다; 시도
+incredible|믿을 수 없는, 놀라운
+feature|특징; 특징으로 하다
+confuse|혼동시키다, 혼란스럽게 하다
+electronic|전자의
+absorb|흡수하다, 열중시키다
+indicate|나타내다, 가리키다
+analyze|분석하다
+stock|재고, 주식; 채워 넣다
+resident|거주자; 거주하는
+labor|노동, 노력; 노동하다
+remark|발언하다; 발언, 언급
+moral|도덕의, 도덕적인; 교훈
+embarrassed|당황한, 쑥스러운
+claim|주장하다, 요구하다; 주장
+reasonable|합리적인, 적당한
+interrupt|방해하다, 중단시키다
+limit|제한하다; 한계
+creature|생물, 창조물
+heal|치유하다, 낫다
+establish|설립하다, 확립하다
+revolution|혁명, 회전
+criticize|비판하다, 비평하다
+convince|확신시키다, 납득시키다
+efficient|효율적인, 능률적인
+stranger|낯선 사람
+tide|조수, 조류, 흐름
+obtain|얻다, 획득하다
+assist|돕다, 거들다
+disaster|재난, 재해
+terrific|아주 좋은, 대단한
+#DAY 6
+specific|구체적인, 특정한
+react|반응하다, 반작용하다
+independent|독립한, 독립적인
+theory|이론, 학설
+qualify|자격을 얻다, 자격을 주다
+consider|고려하다, 간주하다
+recall|기억해 내다, 상기하다; 회상
+risk|위험; 위태롭게 하다
+treatment|치료, 대우
+engage|참여하다, 사로잡다, 약혼시키다
+motivate|동기를 부여하다
+clue|단서, 실마리
+resource|자원, 재원
+probable|있을 법한, 개연성 있는
+depress|우울하게 만들다, 낙담시키다
+fascinate|매혹하다, 마음을 사로잡다
+violent|폭력적인, 격렬한
+alarm|경보, 놀람; 놀라게 하다
+edge|가장자리, 끝; 우위
+deserve|~할 만하다, 받을 자격이 있다
+route|길, 경로
+psychology|심리학, 심리
+passion|열정, 격정
+import|수입하다; 수입(품)
+purchase|구입하다; 구입
+conscience|양심
+pose|자세를 취하다; 자세, 제기하다
+length|길이
+severe|심각한, 가혹한
+decade|10년
+occupy|차지하다, 점령하다
+acquire|습득하다, 얻다
+interact|상호작용하다
+brief|간단한, 짧은; 요약하다
+observe|관찰하다, 준수하다
+poetry|시, 시가
+salary|월급, 봉급
+gram|그램(무게 단위)
+skip|건너뛰다, 빼먹다
+meaningful|의미 있는, 중요한
+#DAY 7
+survival|생존
+comment|논평, 언급; 논평하다
+leap|뛰다, 도약하다; 도약
+plain|분명한, 평범한; 평원
+typical|전형적인, 일반적인
+mere|단순한, 단지 ~에 불과한
+mechanic|정비공, 기계공
+mood|기분, 분위기
+approve|승인하다, 찬성하다
+rural|시골의, 전원의
+finance|재정, 금융; 자금을 대다
+seek|찾다, 구하다
+operation|수술, 작동, 운영
+crime|범죄
+awful|끔찍한, 지독한
+series|연속, 시리즈
+exhausted|기진맥진한, 고갈된
+absolute|절대적인, 완전한
+surround|둘러싸다, 에워싸다
+display|전시하다, 보여주다; 전시
+policy|정책, 방침
+mass|덩어리, 대중; 대량의
+committee|위원회
+accurate|정확한
+arrange|배열하다, 마련하다
+facility|시설, 설비
+consult|상담하다, 참고하다
+refer|언급하다, 참조하다
+attach|붙이다, 첨부하다
+recover|회복하다, 되찾다
+reward|보상; 보답하다
+enormous|거대한, 막대한
+domestic|국내의, 가정의
+wealth|부, 재산
+elementary|초보의, 초등의
+gap|틈, 격차
+except|~을 제외하고; 제외하다
+journey|여행, 여정
+survey|조사; 조사하다
+downtown|시내의; 시내로; 번화가
+#DAY 8
+previous|이전의, 앞선
+produce|생산하다, 만들어 내다
+remain|남아 있다, 계속 ~이다
+entitle|자격을 주다, 제목을 붙이다
+slight|약간의, 사소한
+include|포함하다
+delay|지연시키다, 미루다; 지연
+file|파일, 서류; 보관하다
+ethic|윤리, 도덕
+instant|즉각적인; 순간
+reveal|드러내다, 밝히다
+suppose|가정하다, 생각하다
+leisure|여가, 한가한 시간
+urban|도시의
+witness|목격자; 목격하다
+admit|인정하다, 입학을 허가하다
+muscle|근육
+device|장치, 기구
+borrow|빌리다
+owe|빚지고 있다, ~의 덕분이다
+intend|의도하다, 작정하다
+aspect|측면, 양상
+potential|잠재적인; 잠재력
+award|상; 수여하다
+preserve|보존하다, 보호하다
+spot|장소, 얼룩; 발견하다
+underground|지하의; 지하에
+consequence|결과, 중요성
+target|목표, 표적; 목표로 삼다
+spark|불꽃; 촉발하다
+accomplish|성취하다, 완수하다
+adopt|채택하다, 입양하다
+unique|독특한, 유일한
+slip|미끄러지다; 실수
+civilization|문명
+row|줄, 열; (배를) 젓다
+horizon|수평선, 지평선
+atmosphere|대기, 분위기
+label|라벨, 표; 라벨을 붙이다
+decorate|장식하다
+#DAY 9
+identify|확인하다, 알아보다
+standard|표준, 기준; 표준의
+scale|규모, 저울, 눈금
+evident|명백한, 분명한
+seldom|좀처럼 ~하지 않는
+secretary|비서, 장관
+basis|기초, 근거
+automatic|자동의, 무의식적인
+region|지역, 지방
+empower|권한을 주다
+addict|중독자; 중독되게 하다
+disappoint|실망시키다
+artificial|인공의, 인위적인
+possess|소유하다, 지니다
+rid|없애다, 제거하다
+realistic|현실적인, 사실적인
+encounter|우연히 만나다; 만남
+differ|다르다, 의견이 다르다
+principle|원리, 원칙
+memorize|암기하다
+physics|물리학
+evaluate|평가하다
+tremendous|엄청난, 굉장한
+application|지원(서), 적용, 응용
+vote|투표; 투표하다
+spread|퍼지다, 펼치다; 확산
+impact|충격, 영향; 충돌하다
+cooperate|협력하다
+emit|내뿜다, 방출하다
+request|요청; 요청하다
+guarantee|보증하다; 보증(서)
+resist|저항하다, 참다
+fulfill|이행하다, 달성하다
+stink|악취를 풍기다; 악취
+grant|주다, 승인하다; 보조금
+rely|의지하다, 신뢰하다
+permanent|영구적인, 영속하는
+emergency|비상 (사태)
+substance|물질, 내용
+theme|주제, 테마
+#DAY 10
+hesitate|주저하다, 망설이다
+location|위치, 장소
+restrict|제한하다, 한정하다
+organism|유기체, 생물
+interpret|해석하다, 통역하다
+offer|제공하다, 제안하다; 제의
+distribute|분배하다, 유통하다
+rainforest|열대 우림
+circumstance|상황, 환경
+resolve|해결하다, 결심하다
+suitable|적합한, 적절한
+curve|곡선; 구부러지다
+annoy|짜증나게 하다, 괴롭히다
+frighten|겁먹게 하다
+estimate|추정하다; 추정(치)
+refuse|거절하다
+adventure|모험
+entrance|입구, 입장
+persuade|설득하다
+perceive|인지하다, 알아차리다
+recite|암송하다, 낭독하다
+rub|문지르다, 비비다
+cabin|오두막집, 선실
+gear|장비, 기어, 도구
+ray|광선, 빛줄기
+release|방출하다, 석방하다; 출시
+rank|지위, 계급; 등급을 매기다
+symphony|교향곡
+envy|부러움, 질투; 부러워하다
+corporate|기업의, 법인의
+alternative|대안; 대체의
+retire|은퇴하다, 퇴직하다
+appeal|호소하다, 매력이 있다; 호소
+identical|동일한, 똑같은
+investment|투자
+autograph|(유명인의) 서명; 서명해 주다
+slave|노예
+harm|해, 손해; 해치다
+authority|권위, 당국
+innocence|무죄, 순수함
+#DAY 11
+receive|받다, 받아들이다
+infant|유아, 아기
+calculate|계산하다, 산출하다
+charity|자선, 자선 단체
+accept|받아들이다, 수락하다
+depend|의존하다, ~에 달려 있다
+whereas|반면에, ~인 반면
+broad|넓은, 광범위한
+treat|대하다, 치료하다; 대접
+ignorant|무지한, 무식한
+pure|순수한, 깨끗한
+extinct|멸종된, 사라진
+household|가정, 가구; 가정의
+refund|환불하다; 환불
+continue|계속하다, 계속되다
+institute|기관, 협회; 도입하다
+lately|최근에, 요즘
+ashamed|부끄러운, 수치스러운
+dense|밀집한, 짙은
+rescue|구조하다; 구조
+destination|목적지
+expand|확대하다, 팽창하다
+compete|경쟁하다
+evolution|진화, 발전
+hire|채용하다, 빌리다
+genuine|진짜의, 진실한
+status|지위, 상태
+military|군대의; 군대
+logic|논리, 논리학
+gravity|중력, 심각성
+isolate|고립시키다, 분리하다
+commit|저지르다, 약속하다, 헌신하다
+sum|합계, 금액; 요약하다
+conserve|보존하다, 아끼다
+concept|개념
+swing|흔들리다, 그네; 흔들기
+sensible|분별 있는, 현명한
+marriage|결혼
+reproduce|번식하다, 복제하다
+tone|어조, 음색
+#DAY 12
+cancel|취소하다
+return|돌아오다, 반환하다; 귀환
+invitation|초대, 초청(장)
+precise|정확한, 정밀한
+formal|공식적인, 격식을 차린
+apparent|분명한, 명백한
+departure|출발, 떠남
+visual|시각의, 시각적인
+current|현재의; 흐름, 전류
+agriculture|농업
+leak|새다, 누설하다; 누출
+portion|부분, 일부, 1인분
+trend|추세, 경향
+particle|입자, 미립자
+rite|의식, 의례
+distinct|뚜렷한, 별개의
+component|구성 요소, 부품
+poverty|가난, 빈곤
+sculpture|조각(품)
+descend|내려가다, 하강하다
+universal|보편적인, 우주의
+surface|표면; 표면화하다
+eager|열망하는, 간절히 바라는
+legal|법률의, 합법적인
+annual|연간의, 해마다의
+trap|덫, 함정; 가두다
+demonstrate|증명하다, 시연하다
+companion|동반자, 친구
+democracy|민주주의
+mature|성숙한, 어른스러운; 성숙하다
+brilliant|뛰어난, 눈부신
+faith|믿음, 신앙
+aim|목표; 목표로 하다
+spare|여분의; 할애하다, 아끼다
+transfer|옮기다, 전근시키다; 이동
+oppose|반대하다, 대항하다
+desperate|절박한, 필사적인
+remote|외딴, 먼, 원격의
+offend|기분을 상하게 하다, 위반하다
+awake|깨어 있는; 깨우다
+#DAY 13
+option|선택(권), 선택 사항
+insight|통찰력
+achieve|달성하다, 이루다
+civil|시민의, 민간의
+pause|잠시 멈춤; 멈추다
+prove|증명하다, 입증되다
+lecture|강의; 강의하다
+minor|작은, 미성년의; 부전공
+duty|의무, 관세
+vigor|활력, 기운
+organize|조직하다, 정리하다
+chief|주요한, 최고의; 우두머리
+complicated|복잡한
+digest|소화하다; 요약
+shortage|부족, 결핍
+laboratory|실험실
+stream|개울, 흐름
+forbid|금지하다
+laundry|세탁(물)
+transform|변형시키다, 바꾸다
+discipline|훈련, 규율, 학문 분야
+generous|관대한, 후한
+ultimate|궁극적인, 최종적인
+thrive|번창하다, 잘 자라다
+fiction|소설, 허구
+bet|돈을 걸다; 내기
+royal|왕실의, 왕의
+ruin|파괴하다; 폐허
+worship|숭배하다, 예배하다
+evil|사악한; 악
+scarce|부족한, 드문
+afterward|그 후에, 나중에
+client|고객, 의뢰인
+insure|보험에 들다, 보장하다
+fancy|화려한, 고급의; 공상하다
+surgery|수술
+assign|배정하다, 할당하다
+regulate|규제하다, 조절하다
+mindset|사고방식, 마음가짐
+utility|유용성, 공공 설비
+#DAY 14
+necessity|필요(성), 필수품
+yield|산출하다, 굴복하다; 수확량
+decline|감소하다, 거절하다; 감소
+apply|지원하다, 적용하다
+aside|한쪽으로, 따로
+contemporary|동시대의, 현대의
+bless|축복하다
+explain|설명하다
+prior|이전의, 우선하는
+tolerate|참다, 용인하다
+measure|측정하다; 조치, 척도
+abstract|추상적인; 요약(문)
+cottage|시골 별장, 작은 집
+correct|정확한, 맞는; 바로잡다
+confirm|확인하다, 확정하다
+imitate|모방하다, 흉내 내다
+prey|먹이, 사냥감
+defeat|패배시키다; 패배
+illustrate|설명하다, 삽화를 넣다
+fuse|퓨즈; 융합하다
+pupil|학생, 눈동자
+intellect|지성, 지력
+spice|향신료, 양념
+tempt|유혹하다, 부추기다
+inspire|영감을 주다, 고무하다
+dine|식사하다
+literally|문자 그대로, 말 그대로
+appropriate|적절한, 알맞은
+resort|휴양지; 의지하다
+grab|움켜잡다, 붙잡다
+propose|제안하다, 청혼하다
+wreck|난파선, 잔해; 파괴하다
+document|문서, 서류; 기록하다
+suspect|의심하다; 용의자
+alien|외계인, 외국인; 낯선
+prohibit|금지하다
+install|설치하다, 설비하다
+triumph|승리, 대성공
+scholarship|장학금, 학문
+execute|실행하다, 처형하다
+#DAY 15
+ensure|보장하다, 확실하게 하다
+receipt|영수증, 수령
+detect|발견하다, 감지하다
+trait|특성, 특징
+modest|겸손한, 적당한
+virtual|가상의, 사실상의
+compare|비교하다
+address|주소; 연설하다, 다루다
+inner|내부의, 안쪽의
+contrary|정반대의; 반대
+split|쪼개다, 분열시키다; 분열
+supervise|감독하다
+inhabit|~에 살다, 거주하다
+appear|나타나다, ~처럼 보이다
+commute|통근하다; 통근
+earthquake|지진
+enroll|등록하다, 입학하다
+debate|토론하다; 토론
+abandon|버리다, 포기하다
+conquer|정복하다, 극복하다
+nevertheless|그럼에도 불구하고
+seal|봉인하다; 도장, 물개
+greed|탐욕
+contract|계약(서); 수축하다, 계약하다
+nutrition|영양
+retail|소매; 소매로 팔다
+prejudice|편견
+register|등록하다; 등록(부)
+agency|대리점, 기관
+nurture|양육하다, 기르다
+priest|성직자, 사제
+elegant|우아한, 고상한
+impose|부과하다, 강요하다
+arise|발생하다, 생기다
+attack|공격하다; 공격
+masterpiece|걸작, 명작
+harsh|가혹한, 거친
+drought|가뭄
+criteria|기준들(criterion의 복수)
+extraordinary|비범한, 기이한
+#DAY 16
+general|일반적인; 장군
+spill|엎지르다, 쏟다; 유출
+usual|평소의, 보통의
+routine|일상(의), 틀에 박힌
+eliminate|제거하다, 없애다
+deny|부인하다, 거부하다
+scream|비명을 지르다; 비명
+sensitive|민감한, 예민한
+swallow|삼키다; 제비
+glare|노려보다; 눈부신 빛
+tragic|비극적인
+deprive|빼앗다, 박탈하다
+conscious|의식하는, 의식적인
+interfere|간섭하다, 방해하다
+temporary|일시적인, 임시의
+council|위원회, 의회
+adolescent|청소년; 청소년기의
+associate|연관 짓다, 어울리다; 동료
+arctic|북극의
+capture|사로잡다, 포착하다
+dilute|희석하다; 묽은
+figure|수치, 모습, 인물; 계산하다
+dim|어둑한, 흐릿한; 흐릿해지다
+neighbor|이웃; 이웃한
+crew|승무원, 작업반
+barrier|장벽, 장애물
+tradition|전통
+pedestrian|보행자; 도보의
+glance|힐끗 보다; 흘끗 봄
+irritate|짜증나게 하다, 자극하다
+cruel|잔혹한, 잔인한
+fold|접다; 주름
+trial|재판, 시험
+tribe|부족
+profound|깊은, 심오한
+distinguish|구별하다, 식별하다
+errand|심부름
+welfare|복지, 후생
+statement|진술, 성명
+prevail|우세하다, 널리 퍼지다
+#DAY 17
+widespread|널리 퍼진, 광범위한
+result|결과; 결과로 생기다
+fade|사라지다, 희미해지다
+progress|진전, 진행; 진행하다
+weapon|무기
+drastic|극단적인, 과감한
+reinforcement|강화, 보강
+wonder|궁금해하다; 경탄, 놀라움
+pile|쌓다; 더미
+protect|보호하다
+infection|감염, 전염
+stiffen|뻣뻣하게 하다, 경직되다
+endanger|위험에 빠뜨리다
+adjust|조정하다, 적응하다
+peer|또래, 동료; 응시하다
+renew|갱신하다, 재개하다
+germ|세균, 병균
+atom|원자
+realize|깨닫다, 실현하다
+enrich|풍부하게 하다
+noble|고귀한, 귀족의
+repair|수리하다; 수리
+candidate|후보자, 지원자
+ideal|이상적인; 이상
+crop|농작물, 수확량
+ethnic|민족의, 인종의
+foretell|예언하다
+wholesale|도매; 도매의
+debt|빚, 부채
+representative|대표자; 대표하는
+shift|바꾸다, 이동하다; 변화, 교대
+fame|명성
+strict|엄격한, 엄밀한
+appliance|가전제품, 기구
+furthermore|게다가, 더욱이
+command|명령하다, 지휘하다; 명령
+ecosystem|생태계
+excess|초과; 과도한
+oral|구두의, 입의
+drift|표류하다; 표류, 흐름
+#DAY 18
+solar|태양의
+outstanding|뛰어난, 두드러진
+mislead|오도하다, 잘못 이끌다
+dedicate|바치다, 헌신하다
+crush|눌러 부수다, 으깨다
+sink|가라앉다, 침몰시키다; 싱크대
+entire|전체의, 온
+confront|직면하다, 맞서다
+beard|턱수염
+haste|서두름, 급함
+initial|처음의, 초기의; 머리글자
+destiny|운명
+hardship|고난, 어려움
+escape|탈출하다, 벗어나다; 탈출
+valid|유효한, 타당한
+dispose|배치하다, 처분하다
+exist|존재하다
+optimal|최적의
+hydrogen|수소
+perspective|관점, 시각, 원근법
+thread|실, 줄거리; 꿰다
+dynasty|왕조
+scatter|흩뿌리다, 흩어지다
+gamble|도박하다; 도박
+temper|성질, 침착; 완화하다
+undoubtedly|의심할 여지없이
+raft|뗏목
+minimal|최소한의
+soak|담그다, 흠뻑 적시다
+craft|공예, 기술; 공들여 만들다
+cease|그만두다, 중단하다
+review|복습하다, 검토하다; 논평
+ceiling|천장
+unify|통합하다, 통일하다
+combat|싸우다; 전투
+bump|부딪치다; 혹, 충돌
+primary|주요한, 초기의
+genre|장르
+erase|지우다, 없애다
+doom|운명, 파멸; 불운하게 하다
+#DAY 19
+vital|필수적인, 생명의
+incident|사건, 일
+session|(활동) 시간, 회기
+obvious|분명한, 명백한
+moderate|적당한, 온건한; 완화하다
+budget|예산; 예산을 세우다
+graze|풀을 뜯다; 스치다
+fragile|깨지기 쉬운, 연약한
+myth|신화, 근거 없는 믿음
+ingredient|재료, 성분
+indifferent|무관심한
+strain|부담, 긴장; 혹사시키다
+nutrient|영양소, 영양분
+dismiss|해고하다, 묵살하다
+geometry|기하학
+glacier|빙하
+urge|재촉하다, 충고하다; 충동
+celebrity|유명 인사, 명성
+antique|골동품; 고대의
+profit|이익, 수익
+sphere|구, 구체, 영역
+inherit|물려받다, 상속하다
+editorial|사설; 편집의
+crawl|기어가다; 기기
+scratch|긁다, 긁힌 자국
+diabetes|당뇨병
+congestion|혼잡, 정체
+constitute|구성하다, ~이 되다
+flow|흐르다; 흐름
+investigate|조사하다, 수사하다
+barter|물물교환하다; 물물교환
+circular|원형의, 순환하는
+chilly|쌀쌀한, 으스스한
+ancestor|조상
+fierce|사나운, 맹렬한
+vague|모호한, 막연한
+rough|거친, 대략적인
+content|내용; 만족하는
+obstacle|장애물
+disgrace|불명예, 수치
+#DAY 20
+abolish|폐지하다, 없애다
+assure|보장하다, 확신시키다
+form|형태, 양식; 형성하다
+gender|성, 성별
+innovation|혁신
+opponent|적, 반대자
+present|현재의, 참석한; 선물; 제시하다
+fertile|비옥한, 번식력 있는
+emperor|황제
+dwell|거주하다, 살다
+chore|(집안) 잡일
+grateful|감사하는
+fossil|화석
+glitter|반짝이다; 반짝임
+miserable|비참한, 불행한
+portray|묘사하다, 그리다
+protein|단백질
+backward|뒤쪽으로; 뒤쪽의
+translate|번역하다
+refresh|상쾌하게 하다, 새로 고치다
+tissue|(세포) 조직, 화장지
+lord|군주, 주인
+remove|제거하다, 치우다
+scan|훑어보다, 스캔하다
+pottery|도자기
+layer|층, 겹
+property|재산, 속성
+justify|정당화하다
+polish|닦다, 다듬다; 광택제
+flavor|맛, 풍미; 맛을 내다
+ceremony|의식, 식
+relate|관련시키다, 이야기하다
+strive|노력하다, 분투하다
+radiant|빛나는, 환한
+exclaim|외치다, 소리치다
+asset|자산, 재산
+decay|썩다, 부패하다; 부패
+administer|관리하다, 집행하다
+wage|임금, 급료
+subscribe|구독하다, 가입하다
+#DAY 21
+merit|장점, 가치; ~할 만하다
+dwindle|줄어들다, 점차 감소하다
+conference|회의, 학회
+accuse|비난하다, 고발하다
+enhance|높이다, 향상시키다
+intimate|친밀한, 친한
+reception|환영회, 접수처, 수신
+overwhelm|압도하다, 휩싸다
+coincidence|우연의 일치
+majesty|위엄, 폐하
+shrug|어깨를 으쓱하다
+vicious|악랄한, 잔인한
+cherish|소중히 여기다
+eternal|영원한
+shrink|줄어들다, 움츠러들다
+colleague|동료
+transmit|전송하다, 전달하다
+discard|버리다, 폐기하다
+copper|구리; 구리색의
+orbit|궤도; 궤도를 돌다
+famine|기근, 굶주림
+pill|알약
+immune|면역이 있는, 면제된
+raw|날것의, 가공하지 않은
+superior|우수한, 상급의; 상관
+string|끈, 줄; 일련
+cope|대처하다, 극복하다
+loan|대출(금); 빌려주다
+obedient|순종하는, 복종하는
+procedure|절차, 순서
+bond|유대, 채권; 결속시키다
+angle|각도, 관점
+subtle|미묘한, 섬세한
+depict|묘사하다, 그리다
+radical|급진적인, 근본적인
+caution|조심, 경고; 주의를 주다
+persist|지속하다, 고집하다
+reverse|반대의; 뒤집다, 후진하다
+stuff|물건, 재료; 채워 넣다
+therapy|치료, 요법
+#DAY 22
+skeleton|해골, 뼈대
+strategy|전략, 계획
+attract|끌어들이다, 매혹하다
+hence|따라서, 그러므로
+architecture|건축(학), 건축 양식
+handle|다루다, 처리하다; 손잡이
+wilderness|황야, 자연 그대로의 땅
+category|범주, 부류
+funeral|장례식
+prefer|선호하다
+outcome|결과
+humiliation|굴욕, 창피
+ban|금지하다; 금지(령)
+flush|(얼굴이) 붉어지다; 물을 내리다
+omit|생략하다, 빠뜨리다
+despair|절망; 절망하다
+alert|경계하는; 경고; 경고하다
+compact|소형의, 조밀한; 압축하다
+likewise|마찬가지로
+astonish|깜짝 놀라게 하다
+panic|공황, 공포; 공황에 빠지다
+optimistic|낙관적인
+murder|살인; 살해하다
+fundamental|근본적인, 기본적인
+loyal|충성스러운, 충실한
+humid|습한, 눅눅한
+pretend|~인 척하다
+graduate|졸업하다; 졸업생
+delicate|섬세한, 연약한
+inflate|부풀리다, 팽창시키다
+adequate|충분한, 적절한
+physician|내과 의사
+joint|공동의; 관절, 접합부
+via|~을 통해, ~을 거쳐
+passage|통로, 구절, 통과
+vessel|그릇, 선박, 혈관
+restore|복원하다, 회복시키다
+passive|수동적인
+marble|대리석; 구슬
+classify|분류하다
+#DAY 23
+prepare|준비하다
+transaction|거래, 매매
+sufficient|충분한
+stable|안정된, 안정적인; 마구간
+concern|걱정, 관심; 관련되다
+sympathy|동정, 연민
+principal|주요한; 교장, 원금
+by-product|부산물
+anxiety|불안, 염려
+edible|먹을 수 있는
+federal|연방의
+suffer|고통받다, 시달리다
+casual|평상시의, 우연한
+tablet|알약, 태블릿 컴퓨터
+trade|무역, 거래; 거래하다
+liquid|액체; 액체의
+characteristic|특징; 특유의
+anticipate|예상하다, 기대하다
+outlook|전망, 관점
+desert|사막; 버리다
+infinite|무한한
+roam|돌아다니다, 배회하다
+decent|괜찮은, 품위 있는
+behalf|이익, 대신 (on behalf of)
+distortion|왜곡, 변형
+bud|싹, 봉오리; 싹트다
+symbolic|상징적인
+municipal|시의, 지방 자치제의
+phenomenon|현상
+devote|바치다, 헌신하다
+peasant|소작농, 농민
+diminish|줄이다, 감소하다
+jealous|질투하는, 시기하는
+exclude|제외하다, 배제하다
+flexible|유연한, 융통성 있는
+tenant|세입자, 임차인
+worthwhile|가치 있는, 할 만한
+pavement|인도, 포장도로
+nominate|지명하다, 추천하다
+sacred|신성한, 성스러운
+#DAY 24
+support|지지하다, 부양하다; 지원
+revise|수정하다, 개정하다
+suggest|제안하다, 암시하다
+control|통제하다; 통제, 조절
+mammal|포유동물
+internal|내부의, 국내의
+resent|분개하다, 몹시 싫어하다
+abrupt|갑작스러운, 뜻밖의
+diverse|다양한
+refine|정제하다, 개선하다
+dynamic|역동적인, 활동적인
+nerve|신경, 용기
+prompt|즉각적인; 촉구하다
+suspend|매달다, 일시 중단하다
+industry|산업, 근면
+iceberg|빙산
+monetary|금전의, 통화의
+judge|판단하다; 판사
+gloom|우울, 어둠
+distraction|주의 산만, 기분 전환
+collapse|붕괴하다; 붕괴
+trigger|촉발하다; 방아쇠
+martial|전쟁의, 군대의
+monologue|독백
+deliberate|고의적인, 신중한; 숙고하다
+plot|줄거리, 음모; 구성하다
+rod|막대, 낚싯대
+partial|부분적인, 편파적인
+mutual|상호의, 공동의
+priceless|값을 매길 수 없는, 매우 귀중한
+fate|운명
+pursue|추구하다, 뒤쫓다
+Atlantic|대서양(의)
+weird|기이한, 이상한
+booth|부스, 칸막이 공간
+prescribe|처방하다, 규정하다
+erupt|분출하다, 폭발하다
+insult|모욕하다; 모욕
+gaze|응시하다; 시선
+supreme|최고의, 최상의
+#DAY 25
+context|문맥, 맥락, 상황
+complete|완전한; 완성하다
+race|경주, 인종; 달리다
+dominate|지배하다, 우세하다
+vehicle|차량, 운송 수단
+complain|불평하다
+brochure|(안내용) 소책자
+force|힘; 강요하다
+nest|둥지; 둥지를 틀다
+gain|얻다; 증가, 이익
+curriculum|교육 과정
+sew|바느질하다, 꿰매다
+masculine|남성적인
+frown|얼굴을 찌푸리다; 찌푸림
+astound|아연실색하게 하다
+dictator|독재자
+assessment|평가, 사정
+crucial|결정적인, 중대한
+paralysis|마비
+deck|갑판, 덱; 꾸미다
+cheer|환호하다; 환호, 응원
+carve|조각하다, 새기다
+tease|놀리다, 괴롭히다
+aggressive|공격적인, 적극적인
+cure|치료하다; 치료(법)
+attribute|~의 탓으로 돌리다; 속성
+foster|촉진하다, 기르다
+psychologist|심리학자
+postpone|연기하다, 미루다
+rob|강탈하다, 털다
+abuse|남용, 학대; 남용하다
+bystander|구경꾼, 방관자
+breakdown|고장, 붕괴
+disguise|변장하다, 위장하다; 변장
+blueprint|청사진, 설계도
+rear|뒤쪽(의); 기르다
+output|생산량, 출력
+sermon|설교
+sprout|싹이 트다; 새싹
+tin|주석, 깡통
+#DAY 26
+reform|개혁하다; 개혁
+deal|다루다, 거래하다; 거래
+recruit|모집하다, 신입 사원을 뽑다; 신병
+maintain|유지하다, 주장하다
+workshop|워크숍, 작업장
+patient|환자; 참을성 있는
+convention|관습, 대회, 협약
+devastate|황폐화하다, 파괴하다
+reap|수확하다, 거두다
+overlook|간과하다, 내려다보다
+deliver|배달하다, 전달하다
+reject|거부하다, 거절하다
+nourish|영양을 공급하다, 키우다
+bay|만(灣)
+stun|기절시키다, 깜짝 놀라게 하다
+particular|특정한, 특별한
+bulletin|게시, 공고, 회보
+fluid|유체, 액체; 유동적인
+affair|일, 사건, 정사
+dawn|새벽; 밝아오다
+hostile|적대적인
+contend|다투다, 주장하다
+respect|존경하다; 존경, 측면
+await|기다리다
+concrete|구체적인; 콘크리트
+satisfy|만족시키다
+literate|글을 읽고 쓸 줄 아는
+variable|변하기 쉬운; 변수
+lease|임대(차)하다; 임대 계약
+rule|규칙; 통치하다
+perseverance|인내, 끈기
+fatal|치명적인, 운명적인
+substitute|대신하다; 대리인, 대체물
+invert|뒤집다, 거꾸로 하다
+tension|긴장, 팽팽함
+reign|통치하다; 통치 기간
+crack|금이 가다; 갈라진 금
+startle|깜짝 놀라게 하다
+discourage|낙담시키다, 막다
+compensate|보상하다, 보충하다
+#DAY 27
+convert|전환하다, 개종시키다
+strike|치다, 파업하다; 파업
+suppress|억누르다, 진압하다
+core|핵심, 중심; 핵심적인
+contribute|기여하다, 기부하다
+spear|창
+renowned|유명한, 명성 있는
+era|시대
+withdraw|철회하다, 인출하다, 물러나다
+separate|분리하다; 분리된
+dignity|존엄, 품위
+notify|통지하다, 알리다
+animate|생기를 불어넣다; 살아 있는
+prevent|예방하다, 막다
+bilingual|2개 국어를 하는
+mischief|장난, 해악
+discriminate|차별하다, 구별하다
+exemplify|예증하다, ~의 좋은 예가 되다
+adhere|들러붙다, 고수하다
+superb|최고의, 훌륭한
+peculiar|이상한, 독특한
+sake|이익, 목적
+choke|숨이 막히다, 질식시키다
+folktale|민간 설화
+simultaneously|동시에
+range|범위; (범위가) 이르다
+groom|신랑; 손질하다
+supernatural|초자연적인
+tender|부드러운, 상냥한; 제출하다
+instinct|본능
+gigantic|거대한
+meditate|명상하다, 숙고하다
+mow|(풀을) 베다
+evolve|진화하다, 발전하다
+chase|뒤쫓다; 추적
+afflict|괴롭히다, 고통을 주다
+empirical|경험적인, 실증적인
+coherent|일관성 있는, 논리 정연한
+intolerable|참을 수 없는
+fountain|분수, 샘
+#DAY 28
+bold|대담한, 굵은
+compliment|칭찬하다; 칭찬
+summit|정상, 정상 회담
+troop|군대, 무리
+alter|바꾸다, 변경하다
+conceive|상상하다, 임신하다
+durability|내구성
+destroy|파괴하다
+shallow|얕은, 피상적인
+face|직면하다; 얼굴
+promote|촉진하다, 승진시키다, 홍보하다
+weep|울다, 눈물을 흘리다
+grasp|움켜쥐다, 이해하다; 이해
+overall|전반적인; 종합적으로
+superstition|미신
+colony|식민지, 집단
+absurd|터무니없는, 불합리한
+conduct|수행하다, 지휘하다; 행동
+dormitory|기숙사
+prone|~하기 쉬운, 경향이 있는
+conceal|숨기다, 감추다
+retreat|후퇴하다; 후퇴, 은신처
+compulsive|강박적인, 강제적인
+clinic|진료소, 병원
+banner|현수막, 배너
+formulate|공식화하다, 체계화하다
+vow|맹세; 맹세하다
+malnutrition|영양실조
+heritage|유산
+undergo|겪다, 받다
+boast|자랑하다, 뽐내다
+neutral|중립의, 중성의
+stain|얼룩; 얼룩지게 하다
+incentive|동기, 장려책
+float|뜨다, 떠다니다
+tendency|경향, 성향
+applause|박수(갈채)
+wrestle|씨름하다, 몸싸움하다
+sensation|느낌, 감각, 센세이션
+Confucian|유교의
+#DAY 29
+draft|초안; 초안을 작성하다
+crude|천연 그대로의, 조잡한
+supplement|보충하다; 보충(제)
+velocity|속도, 속력
+tame|길들이다; 길든
+adapt|적응하다, 개조하다
+manage|관리하다, 간신히 해내다
+dismay|경악, 실망; 경악하게 하다
+diagnose|진단하다
+molecule|분자
+reservoir|저수지, 저장소
+conform|따르다, 순응하다
+spacious|넓은, 널찍한
+weave|짜다, 엮다
+boundary|경계(선)
+motive|동기, 이유
+tangible|만져서 알 수 있는, 실재하는
+prominent|저명한, 두드러진
+rigid|엄격한, 뻣뻣한
+archaeology|고고학
+subtract|빼다, 공제하다
+breed|번식시키다, 기르다; 품종
+utmost|최대한의; 최대한도
+proficient|능숙한, 숙달된
+accumulate|축적하다, 모으다
+embody|구현하다, 상징하다
+equity|공평, 형평성, 자기 자본
+violate|위반하다, 침해하다
+ambitious|야심 찬
+intact|온전한, 손상되지 않은
+impulse|충동, 자극
+attend|참석하다, 돌보다
+trim|다듬다, 손질하다; 정돈
+navigate|항해하다, 길을 찾다
+remedy|치료(약), 해결책
+consist|이루어져 있다, ~에 있다
+imprint|각인하다, 인상을 남기다; 자국
+modify|수정하다, 변경하다
+confine|가두다, 한정하다
+dispatch|발송하다, 급파하다; 발송
+#DAY 30
+diameter|지름, 직경
+anecdote|일화
+spatial|공간의, 공간적인
+blame|탓하다, 비난하다; 책임
+geology|지질학
+pledge|서약, 약속; 맹세하다
+cost|비용이 들다; 비용, 대가
+earn|(돈을) 벌다, 얻다
+detect|감지하다, 탐지하다
+temperate|온화한, 절제하는
+soar|급증하다, 높이 날다
+mock|조롱하다; 모의의
+disclose|공개하다, 폭로하다
+exhibit|전시하다, 보이다; 전시품
+symptom|증상, 징후
+invent|발명하다, 지어내다
+awkward|어색한, 서투른
+grind|갈다, 빻다
+expose|노출시키다, 폭로하다
+closet|벽장, 옷장
+damp|축축한, 눅눅한
+script|대본, 원고
+signify|의미하다, 나타내다
+discuss|논의하다, 토론하다
+sibling|형제자매
+lay|놓다, 눕히다, (알을) 낳다
+surveillance|감시, 감독
+discharge|방출하다, 해고하다; 방출
+thorough|철저한, 완전한
+undertake|떠맡다, 착수하다
+panel|패널, 토론자단, 판
+linguistic|언어(학)의
+flourish|번창하다, 번성하다
+feed|먹이를 주다, 먹이다
+sophomore|(대학) 2학년생
+remind|상기시키다, 생각나게 하다
+sole|유일한; 발바닥
+pillar|기둥
+explode|폭발하다, 폭발시키다
+illusion|환상, 착각
+#DAY 31
+regret|후회하다; 후회
+submit|제출하다, 복종하다
+divine|신성한, 신의
+revenue|수입, 세입
+corrupt|부패한; 타락시키다
+mention|언급하다; 언급
+factual|사실의, 사실에 입각한
+swamp|늪, 습지
+expedition|탐험(대), 원정
+abnormal|비정상적인
+storage|저장, 보관
+revive|되살리다, 소생하다
+equator|적도
+motion|움직임, 동작, 동의
+patent|특허(권); 특허를 얻다
+virtue|미덕, 장점
+arithmetic|산수, 계산
+consistent|일관된, 한결같은
+cognitive|인지의, 인식의
+hinder|방해하다, 막다
+humble|겸손한, 초라한
+bounce|튀다, 튀어 오르다
+imprison|투옥하다, 감금하다
+enlist|입대하다, 협력을 구하다
+carbon|탄소
+upcoming|다가오는, 곧 있을
+trace|추적하다; 자취, 흔적
+pulse|맥박, 박동
+locate|위치를 찾다, 두다
+controversy|논란, 논쟁
+flattery|아첨
+regard|간주하다; 관심, 안부
+convenience|편리, 편의 시설
+hygiene|위생
+rush|돌진하다, 서두르다; 돌진
+contaminate|오염시키다
+external|외부의, 외적인
+herd|(짐승의) 떼, 무리
+allocate|할당하다, 배분하다
+gorgeous|아주 아름다운, 멋진
+#DAY 32
+confess|고백하다, 자백하다
+subjective|주관적인
+trivial|사소한, 하찮은
+acknowledge|인정하다, 감사를 표하다
+accord|일치; 부합하다, 주다
+immense|막대한, 엄청난
+extract|추출하다, 뽑아내다; 추출물, 발췌
+sewage|하수, 오물
+reconciliation|화해, 조화
+explore|탐험하다, 탐구하다
+warrant|보증; 정당화하다, 영장
+complement|보완하다; 보완물
+ceramic|도자기; 도자기의
+license|면허(증); 허가하다
+emerge|나타나다, 드러나다
+halt|멈춤; 멈추다
+pierce|꿰뚫다, 관통하다
+ponder|곰곰이 생각하다
+burglar|(주거 침입) 강도
+stroke|뇌졸중, 쓰다듬기; 쓰다듬다
+lottery|복권, 추첨
+certificate|증명서, 자격증
+transplant|이식하다, 옮겨 심다; 이식
+cluster|무리, 집단; 모이다
+plea|애원, 간청, 탄원
+derive|유래하다, 얻다
+plague|전염병, 역병
+ultrasound|초음파
+deluxe|호화로운, 고급의
+convey|전달하다, 나르다
+depth|깊이
+evaporate|증발하다, 사라지다
+lame|절름발이의, 설득력 없는
+intelligence|지능, 정보
+sour|신, 시큼한
+repetitive|반복적인
+oppress|억압하다, 압박하다
+leftover|남은; 남은 음식
+embrace|포옹하다, 받아들이다; 포옹
+blade|칼날, 잎
+#DAY 33
+abundant|풍부한, 많은
+duplicate|복제하다; 복사본, 중복의
+spoil|망치다, 상하다, 버릇없게 하다
+altitude|고도, 해발
+glimpse|흘끗 봄; 언뜻 보다
+blend|섞다, 조화시키다; 혼합
+swell|부풀다, 붓다; 팽창
+grief|슬픔, 비통
+beverage|음료
+warrior|전사, 무사
+shrub|관목
+slice|조각, 한 조각; 얇게 썰다
+exotic|이국적인, 외래의
+arrogant|거만한, 오만한
+vanish|사라지다, 없어지다
+outbreak|발발, 창궐
+accommodate|수용하다, 적응시키다
+cozy|아늑한, 포근한
+recommend|추천하다, 권고하다
+auction|경매; 경매로 팔다
+obsess|사로잡다, 집착하게 하다
+suitor|구혼자
+rational|합리적인, 이성적인
+discreet|신중한, 분별 있는
+pioneer|개척자, 선구자; 개척하다
+assert|주장하다, 단언하다
+undo|원상태로 돌리다, 풀다
+inevitable|피할 수 없는, 필연적인
+elaborate|정교한; 상세히 설명하다
+toss|던지다; 던지기
+retain|보유하다, 유지하다
+maximize|극대화하다
+buildup|증강, 축적
+machinery|기계(류)
+sacrifice|희생하다; 희생
+auditorium|강당, 객석
+linger|오래 머무르다, 남아 있다
+neglect|무시하다, 소홀히 하다; 무시
+feedback|피드백, 반응
+radioactive|방사성의
+#DAY 34
+impair|손상시키다, 약화시키다
+metaphor|은유, 비유
+predominant|우세한, 지배적인
+bruise|멍; 멍들게 하다
+attorney|변호사
+sanitation|위생 시설, 공중위생
+heredity|유전
+naive|순진한, 천진난만한
+shed|(눈물, 피를) 흘리다, 벗다; 헛간
+metropolitan|대도시의
+shield|방패, 보호물; 보호하다
+ecology|생태(학)
+coverage|보도, 적용 범위
+expel|추방하다, 쫓아내다
+plow|쟁기; 갈다
+prolong|연장하다, 늘이다
+fluent|유창한
+margin|여백, 차이, 가장자리
+induce|유도하다, 설득하다
+interior|내부(의)
+ornament|장식(품); 꾸미다
+probe|조사하다, 캐묻다; 탐사
+vibrate|진동하다, 떨다
+speculate|추측하다, 투기하다
+versus|~ 대(對)
+pregnant|임신한
+epidemic|유행병, 전염병
+precede|~에 앞서다
+breathtaking|숨이 멎는 듯한, 놀라운
+foundation|토대, 재단
+stimulate|자극하다, 격려하다
+fabric|직물, 천
+overturn|뒤집다, 뒤엎다
+ripe|익은, 숙성한
+framework|틀, 뼈대, 체제
+urgent|긴급한, 시급한
+settle|정착하다, 해결하다
+conflict|갈등, 충돌; 충돌하다
+vapor|증기, 수증기
+tuition|수업료, 교습
+#DAY 35
+literature|문학, 문헌
+compound|화합물; 합성의, 복합의
+quote|인용하다; 인용구
+inhale|들이마시다
+prospect|전망, 가망
+anchor|닻; 닻을 내리다
+asymmetry|비대칭
+loop|고리, 고리 모양; 고리를 만들다
+withstand|견뎌내다, 버티다
+implement|실행하다; 도구
+anonymous|익명의
+collide|충돌하다
+memorial|기념비, 추모의
+vacant|비어 있는, 공석의
+technical|기술적인, 전문적인
+thrill|짜릿함, 전율; 전율시키다
+wander|돌아다니다, 방황하다
+proportion|비율, 균형
+antibiotic|항생제; 항생의
+overtake|따라잡다, 추월하다
+resemble|닮다, 비슷하다
+orchard|과수원
+compassion|동정심, 연민
+preoccupation|몰두, 집착
+paste|풀, 반죽; 붙이다
+provoke|유발하다, 화나게 하다
+wicked|사악한, 못된
+sprain|삐다; 삠
+sequence|연속, 순서
+stool|등받이 없는 의자
+disrupt|방해하다, 분열시키다
+solitary|혼자의, 고독한
+bury|묻다, 매장하다
+rust|녹; 녹슬다
+fad|일시적 유행
+referee|심판; 심판을 보다
+sector|부문, 분야
+boost|북돋우다, 신장시키다; 증가
+gymnastics|체조
+gross|총계의, 역겨운; 총수입
+#DAY 36
+last|지속되다; 마지막의
+tariff|관세, 요금표
+beloved|사랑하는, 소중한
+lyric|서정시의; 가사
+yeast|효모, 이스트
+skyscraper|고층 건물, 마천루
+inquire|묻다, 조사하다
+spade|삽
+vacuum|진공; 청소기로 청소하다
+migrate|이주하다, 이동하다
+spectacle|구경거리, 장관
+surplus|과잉, 잉여; 나머지의
+simulate|모의실험하다, 흉내 내다
+integration|통합
+hypothesis|가설, 가정
+affirm|단언하다, 확언하다
+fortress|요새
+reed|갈대
+cue|신호, 단서
+mole|점, 두더지
+divide|나누다, 분할하다
+inborn|타고난, 선천적인
+overlap|겹치다; 겹침
+fatigue|피로
+clone|복제하다; 복제 생물
+peel|껍질을 벗기다; 껍질
+ease|편안함, 쉬움; 완화하다
+overcome|극복하다, 이겨내다
+fund|기금, 자금; 자금을 대다
+bias|편견, 선입관
+vaccine|백신
+tread|밟다, 걷다
+vomit|토하다; 구토
+prophecy|예언
+correspond|일치하다, 서신을 주고받다
+cling|달라붙다, 고수하다
+mutation|돌연변이, 변화
+obscure|불분명한, 모호한; 가리다
+tyrant|폭군, 독재자
+odd|이상한, 홀수의
+#DAY 37
+intriguing|흥미로운, 호기심을 자극하는
+constrict|죄다, 수축시키다
+bundle|묶음, 꾸러미; 묶다
+enclose|둘러싸다, 동봉하다
+insert|삽입하다, 끼워 넣다
+keen|열정적인, 예리한
+restrain|억제하다, 제지하다
+aid|도움, 원조; 돕다
+reputation|평판, 명성
+measurement|측정, 치수
+originate|기원하다, 시작되다
+flour|밀가루
+manipulate|조작하다, 교묘히 다루다
+experiment|실험; 실험하다
+patriot|애국자
+interchange|교환하다; 교환, 교차로
+intuitive|직관적인
+garment|의복, 옷
+spontaneous|자발적인, 즉흥적인
+vertical|수직의, 세로의
+testify|증언하다, 입증하다
+mentor|멘토, 조언자
+vivid|생생한, 선명한
+pasture|목초지
+crust|껍질, 빵 껍질, 지각
+comprehend|이해하다, 파악하다
+plunge|뛰어들다, 급락하다; 급락
+nasty|고약한, 불쾌한
+appreciate|감상하다, 고마워하다, 진가를 알다
+strip|벗기다, 박탈하다; 길고 가느다란 조각
+deed|행위, 증서
+skinny|깡마른, 아주 마른
+grill|석쇠(구이); 굽다
+canal|운하
+curse|저주하다; 저주, 욕설
+adverse|불리한, 부정적인
+censorship|검열
+leverage|영향력, 지렛대 작용; 이용하다
+appetite|식욕, 욕구
+flaw|결함, 흠
+#DAY 38
+outgoing|외향적인, 나가는
+verbal|언어의, 구두의
+liberate|해방시키다
+academic|학업의, 학문적인
+advance|나아가다, 진보하다; 진전
+contemplate|심사숙고하다, 응시하다
+underlying|근본적인, 밑에 있는
+segregation|분리, 차별
+stem|줄기; 유래하다
+irrigation|관개, 물을 댐
+consecutive|연속적인
+superficial|피상적인, 표면적인
+refuge|피난(처), 보호
+swear|맹세하다, 욕하다
+allergy|알레르기
+norm|규범, 표준
+endeavor|노력하다; 노력
+erect|똑바로 세운; 세우다
+feminine|여성의, 여성스러운
+drowsy|졸리는
+inspect|검사하다, 점검하다
+carriage|마차, 객차
+primitive|원시적인, 초기의
+compress|압축하다
+steep|가파른, 급격한
+cemetery|묘지
+transport|수송하다; 수송
+exaggerate|과장하다
+random|무작위의, 임의의
+feast|연회, 잔치; 연회를 베풀다
+commemorate|기념하다
+govern|통치하다, 지배하다
+multitask|동시에 여러 작업을 하다
+toxic|독성의, 유독한
+stare|응시하다, 빤히 보다
+chronic|만성적인
+designate|지정하다, 지명하다
+dramatic|극적인, 급격한
+intense|강렬한, 극심한
+propaganda|선전, 홍보
+#DAY 39
+numerous|수많은
+shiver|떨다, 몸서리치다
+retarded|지체된, 발달이 늦은
+belonging|소속, 소지품
+improvise|즉흥적으로 하다, 임시변통하다
+executive|임원, 경영진; 행정의
+chaos|혼돈, 무질서
+microscope|현미경
+ongoing|진행 중인, 계속되는
+vulnerable|취약한, 상처받기 쉬운
+implication|함축, 영향, 연루
+alley|골목, 좁은 길
+authentic|진짜의, 진정한
+compel|강요하다, 억지로 ~하게 하다
+transition|전환, 과도기
+mobility|이동성, 기동성
+incline|~하고 싶게 하다, 기울다; 경사
+attain|이루다, 달성하다
+innate|선천적인, 타고난
+ingenuity|독창성, 기발한 재주
+upset|속상한; 뒤엎다, 당황하게 하다
+stretch|늘이다, 뻗다; 뻗기
+seize|붙잡다, 장악하다
+screw|나사; 나사로 조이다
+shelter|피난처; 보호하다
+province|지방, 도(道), 분야
+coordinate|조정하다, 조화시키다
+deficient|부족한, 결핍된
+privilege|특권; 특권을 주다
+preview|시사회, 예고편; 미리 보다
+slogan|구호, 표어
+savage|야만적인, 사나운; 야만인
+throughout|~내내, ~도처에
+outlaw|불법화하다; 무법자
+squeeze|짜다, 쥐어짜다; 압착
+breakthrough|돌파구, 획기적 발전
+consent|동의하다; 동의
+orphan|고아
+negotiate|협상하다, 교섭하다
+nuisance|성가신 사람[것], 골칫거리
+#DAY 40
+recipe|요리법, 조리법
+deceive|속이다, 기만하다
+sweep|쓸다, 휩쓸다; 청소
+profile|개요, 옆모습, 프로필
+enterprise|기업, 진취적 사업
+successive|연속적인, 잇따른
+paradox|역설, 모순
+surpass|능가하다, 뛰어넘다
+correlation|상관관계
+magnitude|규모, 크기, 중요성
+aesthetics|미학, 심미안
+earnest|진지한, 성실한
+tremble|떨다, 떨리다
+slaughter|도살하다, 학살하다; 학살
+surrender|항복하다, 넘겨주다; 항복
+philosophy|철학
+deplete|고갈시키다
+admire|감탄하다, 존경하다
+starvation|굶주림, 기아
+summon|소환하다, 호출하다
+afford|~할 여유가 있다
+blunt|무딘, 직설적인
+sprint|전력 질주(하다)
+passerby|지나가는 사람, 행인
+tense|긴장한, 팽팽한; (동사의) 시제
+boil|끓다, 끓이다
+timber|목재
+collaborate|협력하다, 공동 작업하다
+stance|입장, 태도, 자세
+blow|(바람이) 불다, 입김을 불다; 강타
+ballot|투표(용지); 투표하다
+resilience|회복력, 탄성
+acquaintance|지인, 아는 사람
+amplify|증폭시키다, 확대하다
+contradict|모순되다, 반박하다
+burst|터지다, 폭발하다; 파열
+cast|던지다, 배역을 정하다; 출연진
+falsify|위조하다, 조작하다
+psychic|초능력의, 정신의
+paddle|노(를 젓다); 패들
+#DAY 41
+steer|조종하다, 이끌다
+affection|애정, 애착
+bid|입찰하다, 말하다; 입찰
+compost|퇴비
+temperament|기질, 성질
+rent|임차하다, 임대하다; 집세
+shred|갈가리 찢다; 조각
+unpredictable|예측할 수 없는
+tribute|헌사, 공물, 찬사
+artery|동맥
+inherent|내재된, 고유의
+harass|괴롭히다, 희롱하다
+narrative|이야기, 서술; 서술의
+assemble|모으다, 조립하다
+spike|뾰족한 못, 급등; 급등하다
+sneak|살금살금 가다, 몰래 하다
+sophisticated|세련된, 정교한
+territory|영토, 영역
+enlightenment|계몽, 깨달음
+cosmetic|화장품; 미용의
+gracious|상냥한, 우아한
+aspire|열망하다, 갈망하다
+obstruct|방해하다, 막다
+patrol|순찰; 순찰하다
+accelerate|가속하다, 촉진하다
+heatstroke|열사병
+oval|타원형의; 타원형
+veteran|베테랑, 퇴역 군인; 노련한
+trail|자국, 오솔길; 뒤쫓다, 끌다
+vocation|직업, 천직
+vegetarian|채식주의자; 채식의
+decode|(암호를) 해독하다
+fellow|동료, 친구; 동료의
+mandate|명령하다, 위임하다; 명령, 권한
+perish|죽다, 멸망하다
+inseparable|분리할 수 없는
+domain|영역, 분야
+statesman|정치가
+connotation|함축, 내포
+stereotype|고정관념; 틀에 박힌 생각을 가지다
+#DAY 42
+hollow|속이 빈; 구멍, 움푹 팬 곳
+structural|구조적인, 구조상의
+mortgage|담보 대출, 융자
+inject|주사하다, 주입하다
+crisis|위기
+painkiller|진통제
+illuminate|밝히다, 조명하다
+mimic|흉내 내다; 모방의
+unearth|발굴하다, 밝혀내다
+wail|울부짖다; 울부짖음
+lessen|줄이다, 줄어들다
+stride|성큼성큼 걷다; 큰 걸음
+applicant|지원자, 신청자
+disprove|~이 틀렸음을 입증하다
+disturb|방해하다, 어지럽히다
+hemisphere|반구
+recur|되풀이되다, 재발하다
+elastic|탄력 있는, 신축성 있는
+counterpart|상대, 대응 관계에 있는 사람
+stubborn|고집 센, 완고한
+suicide|자살
+lure|유혹하다; 미끼, 유혹
+indigenous|토착의, 고유의
+morale|사기, 의욕
+examine|조사하다, 검사하다
+compromise|타협; 타협하다
+yearn|동경하다, 갈망하다
+precaution|예방책, 조심
+torture|고문; 고문하다
+entrust|맡기다, 위임하다
+sway|흔들리다, 좌우하다; 흔들림, 지배
+religious|종교의, 독실한
+obligation|의무, 책무
+pest|해충, 골칫거리
+foremost|맨 앞의, 가장 중요한
+incorporate|통합하다, 포함시키다
+regime|정권, 체제
+terminate|끝내다, 종결시키다
+rebel|반역자; 저항하다
+meanwhile|그동안에, 한편
+#DAY 43
+folklore|민속, 민간 전승
+vast|막대한, 광대한
+preliminary|예비의, 준비의; 예비 단계
+theft|절도, 도둑질
+proliferation|급증, 확산
+amend|개정하다, 수정하다
+recess|휴회, 쉬는 시간; 휴회하다
+exploit|착취하다, 이용하다; 업적
+autonomy|자치, 자율(성)
+outfit|옷 한 벌, 복장; 갖춰 주다
+mourn|애도하다, 슬퍼하다
+evoke|불러일으키다, 환기시키다
+burden|짐, 부담; 부담을 지우다
+latitude|위도, 자유
+patch|헝겊 조각, 부분; 덧대다
+maternal|어머니의, 모계의
+pharmacy|약국
+marine|바다의, 해양의
+prestigious|명망 있는, 일류의
+friction|마찰, 불화
+defend|방어하다, 옹호하다
+fraud|사기
+easygoing|느긋한, 태평한
+insomnia|불면증
+intermediate|중급의, 중간의
+shatter|산산이 부수다, 박살나다
+paradigm|패러다임, 이론적 틀
+charge|청구하다, 충전하다, 비난하다; 요금
+rapid|빠른, 신속한
+premature|조기의, 시기상조의
+pollute|오염시키다
+altruism|이타주의
+fiber|섬유, 섬유질
+irony|아이러니, 반어법
+spectator|관중, 구경꾼
+medieval|중세의
+analogy|유추, 비유
+snatch|낚아채다, 잡아채다
+anthropology|인류학
+outline|개요, 윤곽; 요약하다
+#DAY 44
+equivalent|동등한; 등가물
+composure|침착, 평정
+incurable|불치의, 치료할 수 없는
+parallel|평행한, 유사한; 평행선; ~와 평행하다
+indulge|탐닉하다, 마음껏 즐기다
+meadow|목초지, 초원
+venture|모험(적 사업); 위험을 무릅쓰고 가다
+deflect|빗나가게 하다, 방향을 바꾸다
+adorable|사랑스러운, 귀여운
+complacent|현실에 안주하는, 자기만족의
+explicit|분명한, 명백한
+sturdy|튼튼한, 견고한
+primate|영장류
+patron|후원자, 단골손님
+endure|견디다, 인내하다
+manifest|분명한; 나타내다
+imperial|제국의, 황제의
+duration|지속 기간
+populate|~에 살다, 거주시키다
+frugal|검소한, 절약하는
+aristocrat|귀족
+rejoice|크게 기뻐하다
+comprise|구성하다, 포함하다
+textile|직물, 섬유
+lurk|숨어 있다, 잠복하다
+humanity|인류, 인간성
+approximate|대략의; 근사치로 계산하다
+revenge|복수; 복수하다
+sarcastic|비꼬는, 빈정대는
+terrain|지형, 지역
+toll|통행료, 사상자 수; 종을 울리다
+warfare|전쟁, 전투 행위
+mortal|죽을 운명의; 인간
+spouse|배우자
+crispy|바삭바삭한
+statistical|통계(상)의
+rubbish|쓰레기, 폐기물
+stimulus|자극(제)
+clumsy|서투른, 어설픈
+subsequent|그 다음의, 차후의
+#DAY 45
+relevant|관련 있는, 적절한
+predator|포식자, 약탈자
+drain|배수하다, 빼내다; 배수관
+countless|무수한, 셀 수 없는
+condense|응축하다, 요약하다
+post|게시하다, 발송하다; 우편, 기둥, 직위
+poise|침착, 균형; 균형을 잡다
+disciple|제자, 추종자
+gust|(바람의) 돌풍
+collective|집단적인, 공동의; 집단
+scope|범위, 영역
+compatible|호환되는, 양립할 수 있는
+border|국경, 경계; 접하다
+frontier|국경 지대, 변경, 미개척 분야
+withhold|보류하다, 주지 않다
+verdict|판결, 평결
+stall|가판대, 마구간; 멈추다
+apparatus|기구, 장치
+hail|우박; 환호하다, 부르다
+outburst|분출, 폭발
+vanity|허영(심), 자만
+firsthand|직접의; 직접
+obesity|비만
+dilemma|딜레마, 진퇴양난
+render|~이 되게 하다, 제공하다
+indispensable|없어서는 안 될
+outdated|구식의, 시대에 뒤진
+bother|괴롭히다, 신경 쓰다; 성가심
+counteract|대응하다, 중화시키다
+static|정적인, 고정된; 정전기
+sustain|지속시키다, 떠받치다
+posture|자세, 태도
+discourse|담론, 담화
+bribe|뇌물; 뇌물을 주다
+juggle|저글링하다, 동시에 해내다
+perspiration|땀, 발한
+retention|보유, 유지, 기억(력)
+outrage|격분, 분노; 격분시키다
+distress|고통, 괴로움; 괴롭히다
+nursery|육아실, 모종밭
+#DAY 46
+encircle|둘러싸다, 에워싸다
+notion|개념, 생각
+disgust|혐오감; 역겹게 하다
+fragment|조각, 파편
+oversee|감독하다
+creep|기다, 살금살금 걷다
+clarify|명확히 하다, 분명히 하다
+contagious|전염성의
+deterioration|악화, 퇴보
+currency|통화, 화폐, 통용
+janitor|관리인, 수위
+blush|얼굴을 붉히다; 홍조
+intervene|개입하다, 중재하다
+nomad|유목민
+cuisine|요리(법)
+dare|감히 ~하다, 도전하다
+solvent|용매; 지불 능력이 있는
+cultivate|경작하다, 기르다
+ascent|상승, 오르기
+advocate|옹호하다; 옹호자
+spur|박차를 가하다, 자극하다; 자극
+discern|분별하다, 알아차리다
+scheme|계획, 책략; 계획하다
+weigh|무게를 재다, 따져보다
+publicity|홍보, 대중의 관심
+declare|선언하다, 공표하다
+brisk|활발한, 상쾌한
+exile|추방하다; 망명, 유배
+whisper|속삭이다; 속삭임
+unanimous|만장일치의
+deviation|일탈, 벗어남
+dissolve|녹다, 녹이다, 해산하다
+constraint|제약, 강요
+itch|가려움; 가렵다
+fling|내던지다, 던지다
+delude|속이다, 현혹하다
+dehydrate|탈수시키다
+underneath|~의 아래에, 밑에
+metabolism|신진대사
+appoint|임명하다, 지정하다
+#DAY 47
+pinch|꼬집다; 꼬집기
+punctual|시간을 지키는
+arbitrary|임의의, 독단적인
+catastrophe|대참사, 재앙
+exert|(힘, 영향력을) 가하다, 발휘하다
+aviate|비행하다, 조종하다
+headquarters|본부, 본사
+rectangular|직사각형의
+delegate|위임하다; 대표자
+elect|선출하다, 선택하다
+thorn|가시
+empathize|공감하다
+expertise|전문 지식
+renovate|개조하다, 수리하다
+wrench|비틀다, 렌치; 비틀기
+interval|간격, 휴식 시간
+degrade|저하시키다, 비하하다
+retort|말대꾸하다, 반박하다; 반박
+shudder|몸서리치다; 전율
+realm|영역, 왕국
+segment|부분, 구획; 분할하다
+coexist|공존하다
+hospitality|환대, 접대
+estate|토지, 재산
+displace|대체하다, 쫓아내다
+cripple|불구로 만들다, 마비시키다
+drawback|결점, 단점
+tactics|전술, 작전
+dread|두려움; 몹시 무서워하다
+dispute|분쟁; 반박하다
+console|위로하다; 콘솔
+stack|더미, 무더기; 쌓다
+cynical|냉소적인, 비꼬는
+reprove|꾸짖다, 나무라다
+verify|확인하다, 입증하다
+engross|몰두시키다
+bulk|대량, 큰 규모
+despise|경멸하다
+manuscript|원고, 필사본
+flee|달아나다, 도망치다
+#DAY 48
+prehistoric|선사 시대의
+barrel|통, 배럴
+predecessor|전임자, 선배
+alienate|소외시키다, 멀어지게 하다
+proclaim|선포하다, 공표하다
+subordinate|종속된, 하위의; 부하
+furnish|(가구를) 비치하다, 제공하다
+fume|연기, 매연; 화내다
+staple|주식, 주요 산물; 주된
+dimension|차원, 치수
+dispersal|분산, 흩어짐
+eloquent|웅변의, 유창한
+innermost|가장 깊숙한, 맨 안쪽의
+hazardous|위험한
+skull|두개골
+detergent|세제
+brutal|잔인한, 가혹한
+rash|발진; 성급한
+bypass|우회하다; 우회로
+dispense|나누어 주다, 조제하다
+tact|재치, 요령
+monotonous|단조로운
+perpetual|영속적인, 끊임없는
+eligible|자격이 있는, 적격의
+legacy|유산
+melancholy|우울(한); 우울증
+simplicity|단순함, 간단함
+hierarchy|계층, 위계질서
+overload|과부하; 과적하다
+enact|(법을) 제정하다
+burnout|극도의 피로, 소진
+legitimate|합법적인, 정당한
+shuffle|뒤섞다, 발을 끌며 걷다
+summarize|요약하다
+eject|쫓아내다, 배출하다
+intersection|교차로, 교차
+quest|탐구, 추구; 찾다
+linear|선의, 직선의
+landslide|산사태, 압도적 승리
+plausible|그럴듯한, 타당해 보이는
+#DAY 49
+endow|부여하다, 기부하다
+extrinsic|외적인, 외부에서 온
+merge|합병하다, 합치다
+frantic|제정신이 아닌, 필사적인
+moan|신음하다; 신음 소리
+merchandise|상품, 물품
+respectively|각각, 제각기
+subdue|정복하다, 진압하다
+conviction|신념, 유죄 판결
+stout|뚱뚱한, 튼튼한
+reckon|생각하다, 계산하다
+enchant|매혹하다, 마법을 걸다
+entail|수반하다, 필요로 하다
+demolish|철거하다, 부수다
+degenerate|퇴보하다, 악화되다; 타락한
+sentiment|감정, 정서
+offspring|자식, 자손
+detest|혐오하다, 몹시 싫어하다
+tackle|(문제 등을) 다루다, 태클하다
+defy|거역하다, 반항하다
+inference|추론, 추측
+refraction|굴절
+dusk|황혼, 해질녘
+detach|떼어 내다, 분리하다
+antagonist|적대자, 대항자
+thrust|밀치다, 찌르다; 밀기
+creed|신조, 교리
+equate|동일시하다, 같다고 보다
+misplace|제자리에 두지 않다, 잘못 두다
+auditory|청각의
+missionary|선교사
+cosmopolitan|세계적인, 국제적인
+secondhand|중고의; 간접적으로
+multiple|다수의, 복합적인; 배수
+embed|박다, 끼워 넣다
+propel|추진하다, 나아가게 하다
+reptile|파충류
+erosion|침식, 부식
+feat|위업, 공적
+utensil|도구, (가정용) 기구
+#DAY 50
+penetrate|관통하다, 침투하다
+intrude|침입하다, 방해하다
+notable|주목할 만한, 유명한
+grumble|투덜거리다; 불평
+landfill|쓰레기 매립(지)
+scrutiny|정밀 조사, 감시
+reckless|무모한, 분별없는
+synthetic|합성의, 인조의
+productive|생산적인, 다산의
+outset|시초, 착수
+peril|위험, 위기
+rage|분노, 격노; 격노하다
+kidnap|유괴하다, 납치하다
+liable|~할 책임이 있는, ~하기 쉬운
+insane|제정신이 아닌, 미친
+pitfall|함정, 위험
+radius|반지름, 반경
+hybrid|잡종, 혼합물
+uncover|밝혀내다, 뚜껑을 벗기다
+limb|팔다리, 큰 가지
+setback|좌절, 차질
+prudent|신중한, 분별 있는
+solidify|굳히다, 응고시키다
+grudge|원한; 원망하다
+transcend|초월하다, 뛰어넘다
+tangle|얽히다, 엉키게 하다; 엉킨 것
+subsidy|보조금, 장려금
+ambiguous|애매모호한
+enthusiasm|열정, 열광
+bankruptcy|파산
+pollination|수분(受粉)
+prosper|번영하다, 번창하다
+phase|단계, 국면
+veterinarian|수의사
+counterattack|반격; 반격하다
+cumulative|누적되는, 누적의
+infrastructure|기반 시설
+wound|상처; 부상을 입히다
+discrete|별개의, 분리된
+fluctuation|변동, 오르내림
+</script>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)};
+  var store={
+    get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+    set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  };
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+  /* ---------- data ---------- */
+  var DAYS=[];
+  (function(){
+    var cur=null;
+    $('#words').textContent.split('\n').forEach(function(l){
+      l=l.trim(); if(!l) return;
+      if(l.indexOf('#DAY')===0){cur=[];DAYS.push(cur);return}
+      var i=l.indexOf('|'); cur.push({w:l.slice(0,i),m:l.slice(i+1)});
+    });
+  })();
+  function pad(n){return String(n).padStart(4,'0')}
+  function mhtml(m){return m.split(';').map(function(p){return '<span class="ml">'+esc(p.trim())+'</span>'}).join('')}
+
+  /* ---------- speech ---------- */
+  var synth=window.speechSynthesis, voice=null;
+  var canSpeak=!!(synth&&window.SpeechSynthesisUtterance);
+  function pickVoice(){
+    if(!canSpeak) return;
+    var vs=synth.getVoices()||[];
+    voice=vs.find(function(v){return /en[-_]US/i.test(v.lang)&&/google|samantha|natural|enhanced/i.test(v.name)})
+      ||vs.find(function(v){return /en[-_]US/i.test(v.lang)})
+      ||vs.find(function(v){return /^en/i.test(v.lang)})||null;
+  }
+  if(canSpeak){pickVoice(); if(synth.addEventListener) synth.addEventListener('voiceschanged',pickVoice)}
+  var lastU=null;
+  function toast(msg,word){
+    var el=$('#toast');
+    if(!msg){el.hidden=true;return}
+    el.innerHTML='<span>'+msg+'</span>'+(word?'<a href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(word)+'" target="_blank" rel="noopener">네이버 사전에서 듣기</a>':'');
+    el.hidden=false;
+  }
+  function attempt(text,btn,useVoice){
+    var u=new SpeechSynthesisUtterance(text); lastU=u;   /* keep a reference: some browsers drop sound if it is garbage-collected */
+    u.lang='en-US'; u.rate=.85; u.volume=1;
+    if(useVoice&&voice) u.voice=voice;
+    var started=false;
+    u.onstart=function(){started=true;toast(null);if(btn)btn.classList.add('on')};
+    u.onend=function(){if(btn)btn.classList.remove('on')};
+    u.onerror=function(ev){
+      if(btn)btn.classList.remove('on');
+      var er=ev&&ev.error;
+      if(er==='canceled'||er==='interrupted') return;
+      if(useVoice&&voice){attempt(text,btn,false);return}
+      toast('발음을 재생하지 못했어요. 기기 볼륨과 설정의 텍스트 음성 변환(TTS)에 영어 음성이 있는지 확인해 주세요.',text);
+    };
+    synth.speak(u);
+    setTimeout(function(){
+      if(!started&&lastU===u&&!synth.speaking){
+        if(btn)btn.classList.remove('on');
+        toast('소리가 나지 않아요. 기기 볼륨과 텍스트 음성 변환(TTS) 설정을 확인해 주세요.',text);
+      }
+    },2500);
+  }
+  function say(text,btn){
+    if(!canSpeak){toast('이 화면에서는 발음 재생을 지원하지 않아요. 크롬 같은 브라우저에서 열어 보세요.',text);return}
+    try{
+      if(synth.speaking||synth.pending) synth.cancel();
+      if(synth.resume) synth.resume();
+      attempt(text,btn,true);
+    }catch(e){toast('발음 재생 중 오류가 났어요.',text)}
+  }
+  var ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
+  function speakBtn(text,label){
+    return '<button type="button" class="speak" data-act="speak" data-say="'+esc(text)+'" aria-label="'+esc(text)+' 발음 듣기">'+ICON+'<span>'+(label||'발음 듣기')+'</span></button>';
+  }
+
+  /* ---------- state ---------- */
+  var S={
+    day:store.get('wm_day',1), view:'select', mode:'en',
+    queue:[], total:0, known:0, missed:new Set(), everMissed:new Set(), revealed:false, round:1,
+    shuffle:store.get('wm_shuffle',true), auto:store.get('wm_auto',true)
+  };
+  if(!(S.day>=1&&S.day<=50)) S.day=1;
+  var doneDays=store.get('wm_done',{});
+
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function dayWords(){return DAYS[S.day-1]}
+
+  /* ---------- strip ---------- */
+  var strip=$('#strip');
+  (function(){
+    var h='';
+    for(var d=1;d<=50;d++) h+='<button type="button" class="chip" data-act="day" data-day="'+d+'" aria-pressed="false"><small>DAY</small><b>'+d+'</b></button>';
+    strip.innerHTML=h;
+  })();
+  function paintStrip(scroll){
+    strip.querySelectorAll('.chip').forEach(function(c){
+      var d=+c.dataset.day;
+      c.setAttribute('aria-pressed',d===S.day?'true':'false');
+      c.classList.toggle('done',!!doneDays[d]);
+    });
+    if(scroll){var c=strip.querySelector('[data-day="'+S.day+'"]'); if(c){
+      var x=c.offsetLeft-strip.clientWidth/2+c.clientWidth/2; strip.scrollTo({left:x,behavior:'smooth'})}}
+  }
+  $('#stripPrev').onclick=function(){strip.scrollBy({left:-strip.clientWidth*.8,behavior:'smooth'})};
+  $('#stripNext').onclick=function(){strip.scrollBy({left:strip.clientWidth*.8,behavior:'smooth'})};
+
+  /* ---------- views ---------- */
+  var main=$('#main'), bar=$('#bar');
+
+  function viewSelect(){
+    var ws=dayWords(), first=(S.day-1)*40+1, last=S.day*40;
+    var list=ws.map(function(x,i){return '<li><span class="n">'+(first+i)+'</span><span class="w">'+esc(x.w)+'</span><span class="m">'+esc(x.m)+'</span></li>'}).join('');
+    main.innerHTML=
+      '<section class="panel"><div class="hd"><h1>DAY '+S.day+'</h1><p>No. '+pad(first)+' – '+pad(last)+'<br>'+ws.length+'단어</p></div></section>'+
+      '<section><p class="sec-label">테스트 방식 선택</p><div class="modes">'+
+        '<button type="button" class="mode" data-act="mode" data-mode="en"><strong>영어단어</strong>'+
+          '<span class="flow"><em>한글 뜻</em>이 문제로,<br>영어 단어를 맞힙니다</span><span class="eg">뜻 → 영어단어</span></button>'+
+        '<button type="button" class="mode" data-act="mode" data-mode="ko"><strong>한글단어</strong>'+
+          '<span class="flow"><em>영어 단어</em>가 문제로,<br>한글 뜻을 맞힙니다</span><span class="eg">영어단어 → 뜻</span></button>'+
+      '</div></section>'+
+      '<section class="panel opts"><label class="opt"><span>섞어서 출제<small>끄면 단어 번호 순서대로</small></span><input type="checkbox" id="optShuffle"'+(S.shuffle?' checked':'')+'></label>'+
+        '<label class="opt"><span>정답 보면 발음 자동 재생<small>끄면 발음 듣기 버튼으로만 재생</small></span><input type="checkbox" id="optAuto"'+(S.auto?' checked':'')+'></label></section>'+
+      '<details class="list"><summary>DAY '+S.day+' 단어 목록 보기</summary><ul class="wl">'+list+'</ul></details>';
+    bar.innerHTML='';
+    bar.hidden=true;
+  }
+
+  function startRound(idxs){
+    S.queue=S.shuffle?shuffled(idxs):idxs.slice();
+    S.total=idxs.length; S.known=0; S.missed=new Set(); S.revealed=false;
+    S.view='study'; render();
+  }
+  function startMode(mode){
+    S.mode=mode; S.round=1; S.everMissed=new Set();
+    startRound(dayWords().map(function(_,i){return i}));
+  }
+
+  function viewStudy(){
+    var i=S.queue[0], x=dayWords()[i], no=pad((S.day-1)*40+i+1);
+    var en=S.mode==='en';
+    var left=S.queue.length, again=S.queue.filter(function(k){return S.missed.has(k)}).length;
+    var q=en?'<div class="q-ko">'+mhtml(x.m)+'</div>':'<div class="q-word">'+esc(x.w)+'</div>';
+    var ans='';
+    if(S.revealed){
+      ans='<div class="answer" aria-live="polite"><span class="tag">'+(en?'정답 · 영어단어':'정답 · 한글단어')+'</span>'+
+        (en?'<div class="a-word">'+esc(x.w)+'</div>':'<div class="a-ko">'+mhtml(x.m)+'</div>')+
+        speakBtn(x.w,en?'발음 듣기':esc(x.w)+' 발음 듣기')+'</div>';
+    }
+    main.innerHTML=
+      '<div class="study-head"><button type="button" class="ghost" data-act="exit">‹ DAY '+S.day+'</button>'+
+        '<div class="counts"><span class="l">남음<b>'+left+'</b></span><span class="a">다시<b>'+again+'</b></span></div></div>'+
+      '<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+S.total+'" aria-valuenow="'+S.known+'"><i style="width:'+(S.known/S.total*100)+'%"></i></div>'+
+      '<article class="card"><div class="card-top"><span>No. '+no+'</span><span class="tag">'+(en?'뜻 → 영어단어':'영어단어 → 뜻')+(S.round>1?' · 복습':'')+'</span></div>'+
+        '<div class="face">'+q+'</div>'+ans+'</article>';
+    bar.hidden=false;
+    bar.innerHTML=S.revealed
+      ? '<button type="button" class="btn again" data-act="again">다시<small>곧 다시 나와요</small></button><button type="button" class="btn known" data-act="known">알았음<small>다음 카드</small></button>'
+      : '<button type="button" class="btn primary" data-act="reveal" id="revealBtn">정답보기</button>';
+  }
+
+  function viewDone(){
+    var total=S.total, miss=S.missed.size;
+    var all=S.everMissed;
+    var list=Array.from(all).map(function(i){var x=dayWords()[i];
+      return '<li><div class="t"><div class="w">'+esc(x.w)+'</div><div class="m">'+esc(x.m)+'</div></div>'+'<button type="button" class="speak" data-act="speak" data-say="'+esc(x.w)+'" aria-label="'+esc(x.w)+' 발음 듣기">'+ICON+'</button>'+'</li>'}).join('');
+    var firstOk=total-S.firstMissCount;
+    main.innerHTML=
+      '<section class="panel"><p class="sec-label" style="text-align:center">DAY '+S.day+' · '+(S.mode==='en'?'영어단어':'한글단어')+(S.round>1?' · 복습':'')+' 완료</p>'+
+        '<div class="score"><b>'+total+'</b><span>개 모두 확인했어요</span></div>'+
+        '<div class="stats"><div class="stat ok"><b>'+firstOk+'</b><span>한 번에 알았음</span></div><div class="stat no"><b>'+S.firstMissCount+'</b><span>다시 본 단어</span></div></div></section>'+
+      (all.size?'<section class="panel"><p class="sec-label">다시 본 단어</p><ul class="missed">'+list+'</ul></section>':'');
+    bar.hidden=true;
+    var acts='';
+    if(all.size) acts+='<button type="button" class="btn primary" data-act="retry">다시 본 단어만 복습 ('+all.size+')</button>';
+    acts+='<button type="button" class="btn line" data-act="restart">이 DAY 처음부터 다시</button>';
+    if(S.day<50) acts+='<button type="button" class="btn line" data-act="nextday">DAY '+(S.day+1)+' 로 이동</button>';
+    main.insertAdjacentHTML('beforeend','<div class="done-actions">'+acts+'</div>');
+  }
+
+  function render(){
+    paintStrip(false); toast(null);
+    if(S.view==='select') viewSelect();
+    else if(S.view==='study') viewStudy();
+    else viewDone();
+    main.scrollTop=0;
+  }
+
+  /* ---------- actions ---------- */
+  function reveal(){
+    if(S.view!=='study'||S.revealed) return;
+    S.revealed=true; viewStudy();
+    var b=main.querySelector('.answer .speak');
+    if(S.auto&&b) say(dayWords()[S.queue[0]].w,b);
+  }
+  function grade(ok){
+    if(S.view!=='study'||!S.revealed) return;
+    var i=S.queue.shift();
+    if(ok){
+      S.known++;
+    }else{
+      S.missed.add(i); S.everMissed.add(i);
+      S.queue.splice(Math.min(3,S.queue.length),0,i);
+    }
+    S.revealed=false;
+    if(!S.queue.length){
+      S.firstMissCount=S.everMissed.size;
+      S.view='done';
+      if(S.round===1){doneDays[S.day]=1; store.set('wm_done',doneDays)}
+    }
+    if(canSpeak) try{synth.cancel()}catch(e){}
+    render();
+  }
+  function goDay(d){
+    if(canSpeak) try{synth.cancel()}catch(e){}
+    S.day=d; S.view='select'; store.set('wm_day',d);
+    render(); paintStrip(true);
+  }
+
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-act]'); if(!t) return;
+    var a=t.dataset.act;
+    if(a==='day') goDay(+t.dataset.day);
+    else if(a==='mode') startMode(t.dataset.mode);
+    else if(a==='reveal') reveal();
+    else if(a==='again') grade(false);
+    else if(a==='known') grade(true);
+    else if(a==='speak') say(t.dataset.say,t);
+    else if(a==='exit') goDay(S.day);
+    else if(a==='restart') startMode(S.mode);
+    else if(a==='nextday') goDay(S.day+1);
+    else if(a==='retry'){S.round++; var ids=Array.from(S.everMissed); S.everMissed=new Set(); S.firstMissCount=0; startRound(ids)}
+  });
+  document.addEventListener('change',function(e){
+    if(e.target.id==='optShuffle'){S.shuffle=e.target.checked; store.set('wm_shuffle',S.shuffle)}
+    if(e.target.id==='optAuto'){S.auto=e.target.checked; store.set('wm_auto',S.auto)}
+  });
+  document.addEventListener('keydown',function(e){
+    if(S.view!=='study'||e.ctrlKey||e.metaKey||e.altKey) return;
+    var onBtn=e.target&&e.target.closest&&e.target.closest('button');
+    var k=e.key;
+    if(!S.revealed){
+      if((k===' '||k==='Enter')&&!onBtn||k==='ArrowDown'){e.preventDefault();reveal()}
+    }else{
+      if(k==='1'||k==='ArrowLeft'){e.preventDefault();grade(false)}
+      else if(k==='2'||k==='ArrowRight'||((k===' '||k==='Enter')&&!onBtn)){e.preventDefault();grade(true)}
+      else if(k==='p'||k==='P'){var b=main.querySelector('.answer .speak'); if(b) say(dayWords()[S.queue[0]].w,b)}
+    }
+  });
+
+  paintStrip(false);
+  render();
+  setTimeout(function(){paintStrip(true)},60);
+})();
+</script>
+
+</body>
+</html>
