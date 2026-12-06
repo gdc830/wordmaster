@@ -160,7 +160,7 @@ details.list summary::-webkit-details-marker{display:none}
 <body>
 <div id="app">
   <header>
-    <div class="brand"><b>워드마스터 수능 2000</b><span id="brandSub">DAY 1~50 · 총 2000단어</span></div>
+    <div class="brand"><b>워드마스터 수능 2000</b><span id="brandSub">DAY 1~50 · 총 2000단어 · v3</span></div>
     <div class="strip-wrap" style="margin-top:8px">
       <button class="nav" id="stripPrev" type="button" aria-label="이전 DAY 목록">‹</button>
       <div class="strip" id="strip" role="group" aria-label="DAY 선택"></div>
@@ -2259,6 +2259,8 @@ fluctuation|ˌflʌktʃuˈeɪʃən|변동, 오르내림, 요동
   }
   if(canSpeak){pickVoice(); if(synth.addEventListener) synth.addEventListener('voiceschanged',pickVoice)}
   var lastU=null;
+  /* 소리 보정: 단어만 읽으면 TTS가 다른 품사(명사)로 읽는 단어는 읽을 철자를 바꿔서 전달 (화면 표시는 그대로) */
+  var SAYAS={refuse:'rih fuse'};
   function toast(msg,word){
     var el=$('#toast');
     if(!msg){el.hidden=true;return}
@@ -2266,7 +2268,7 @@ fluctuation|ˌflʌktʃuˈeɪʃən|변동, 오르내림, 요동
     el.hidden=false;
   }
   function attempt(text,btn,useVoice){
-    var u=new SpeechSynthesisUtterance(text); lastU=u;   /* keep a reference: some browsers drop sound if it is garbage-collected */
+    var u=new SpeechSynthesisUtterance(SAYAS[text]||text); lastU=u;   /* keep a reference: some browsers drop sound if it is garbage-collected */
     u.lang='en-US'; u.rate=.85; u.volume=1;
     if(useVoice&&voice) u.voice=voice;
     var started=false;
