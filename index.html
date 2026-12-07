@@ -164,7 +164,7 @@ details.list summary::-webkit-details-marker{display:none}
 <body>
 <div id="app">
   <header>
-    <div class="brand"><b>워드마스터 수능 2000</b><span id="brandSub">DAY 1~50 · 2000단어 · v4<button type="button" class="trkdot" id="trkDot" data-act="trk" data-s="off" aria-label="학습 기록 상태 보기">●</button></span></div>
+    <div class="brand"><b>워드마스터 수능 2000</b><span id="brandSub">DAY 1~50 · 2000단어 · v5<button type="button" class="trkdot" id="trkDot" data-act="trk" data-s="off" aria-label="학습 기록 상태 보기">●</button></span></div>
     <div class="strip-wrap" style="margin-top:8px">
       <button class="nav" id="stripPrev" type="button" aria-label="이전 DAY 목록">‹</button>
       <div class="strip" id="strip" role="group" aria-label="DAY 선택"></div>
@@ -2421,7 +2421,7 @@ fluctuation|ˌflʌktʃuˈeɪʃən|변동, 오르내림, 요동
 
 
   /* ---------- 학습 기록 (공부한 시간·DAY·카드별 생각시간을 부모님 시트로 전송) ---------- */
-  var TRACK_URL='';                                  /* Apps Script 웹 앱 주소(…/exec). 비워 두면 기록 꺼짐 */
+  var TRACK_URL='https://script.google.com/macros/s/AKfycbxqS0H1qAVWXat2j3oPG0n4GZ8J4xccL2uaOKp7LpkizK-LohDQzz8-4R7FgX4zpoMkPg/exec';                                  /* Apps Script 웹 앱 주소(…/exec). 비워 두면 기록 꺼짐 */
   var TRACK_TOKEN='461902f3ba903568ce294e5d';
   var TRK=(function(){
     var IDLE=90000, GAP=600000, K_S='wm_trk', K_Q='wm_trkq', K_D='wm_dev';
