@@ -151,6 +151,10 @@ details.list summary::-webkit-details-marker{display:none}
 
 .toast{flex:none;display:flex;flex-direction:column;gap:6px;padding:10px 14px;border-radius:12px;background:var(--bad-soft);border:1px solid var(--bad);font-size:13px;line-height:1.45}
 .toast[hidden],#bar[hidden]{display:none}
+.toast.info{background:var(--good-soft);border-color:var(--good)}
+#brandSub{white-space:nowrap}
+.trkdot{border:0;background:none;padding:8px 4px 8px 6px;margin:-8px -4px -8px 0;font:inherit;font-size:13px;line-height:1;cursor:pointer;color:var(--muted)}
+.trkdot[data-s=ok]{color:var(--good)} .trkdot[data-s=wait]{color:#D19A00} .trkdot[data-s=err]{color:var(--bad)}
 .toast a{color:var(--accent);font-weight:700;text-decoration:underline;min-height:24px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -160,7 +164,7 @@ details.list summary::-webkit-details-marker{display:none}
 <body>
 <div id="app">
   <header>
-    <div class="brand"><b>워드마스터 수능 2000</b><span id="brandSub">DAY 1~50 · 총 2000단어 · v3</span></div>
+    <div class="brand"><b>워드마스터 수능 2000</b><span id="brandSub">DAY 1~50 · 2000단어 · v4<button type="button" class="trkdot" id="trkDot" data-act="trk" data-s="off" aria-label="학습 기록 상태 보기">●</button></span></div>
     <div class="strip-wrap" style="margin-top:8px">
       <button class="nav" id="stripPrev" type="button" aria-label="이전 DAY 목록">‹</button>
       <div class="strip" id="strip" role="group" aria-label="DAY 선택"></div>
@@ -2262,7 +2266,7 @@ fluctuation|ˌflʌktʃuˈeɪʃən|변동, 오르내림, 요동
   /* 소리 보정: 단어만 읽으면 TTS가 다른 품사(명사)로 읽는 단어는 읽을 철자를 바꿔서 전달 (화면 표시는 그대로) */
   var SAYAS={refuse:'rih fuse'};
   function toast(msg,word){
-    var el=$('#toast');
+    var el=$('#toast'); el.classList.remove('info');
     if(!msg){el.hidden=true;return}
     el.innerHTML='<span>'+msg+'</span>'+(word?'<a href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(word)+'" target="_blank" rel="noopener">네이버 사전에서 듣기</a>':'');
     el.hidden=false;
@@ -2357,7 +2361,7 @@ fluctuation|ˌflʌktʃuˈeɪʃən|변동, 오르내림, 요동
   function startRound(idxs){
     S.queue=S.shuffle?shuffled(idxs):idxs.slice();
     S.total=idxs.length; S.known=0; S.missed=new Set(); S.revealed=false;
-    S.view='study'; render();
+    S.view='study'; TRK.roundStart(); render();
   }
   function startMode(mode){
     S.mode=mode; S.round=1; S.everMissed=new Set();
@@ -2410,21 +2414,152 @@ fluctuation|ˌflʌktʃuˈeɪʃən|변동, 오르내림, 요동
   function render(){
     paintStrip(false); toast(null);
     if(S.view==='select') viewSelect();
-    else if(S.view==='study') viewStudy();
+    else if(S.view==='study'){ viewStudy(); if(!S.revealed) TRK.shown() }
     else viewDone();
     main.scrollTop=0;
   }
 
+
+  /* ---------- 학습 기록 (공부한 시간·DAY·카드별 생각시간을 부모님 시트로 전송) ---------- */
+  var TRACK_URL='';                                  /* Apps Script 웹 앱 주소(…/exec). 비워 두면 기록 꺼짐 */
+  var TRACK_TOKEN='461902f3ba903568ce294e5d';
+  var TRK=(function(){
+    var IDLE=90000, GAP=600000, K_S='wm_trk', K_Q='wm_trkq', K_D='wm_dev';
+    var on=!!TRACK_URL, T=null, Q=store.get(K_Q,{}), lastInt=0, lastTick=Date.now(), lastFlush=0, ticks=0;
+    var cs0=0, ra0=0, rd0=0, think=0, inflight=false, timer=null, dirty=false, lastOk=0, lastErr='', state=on?'wait':'off';
+    var dev=store.get(K_D,null); if(!dev){dev=Math.random().toString(36).slice(2,8); store.set(K_D,dev)}
+    function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
+    function fresh(now){return {sid:uid(),st:now,la:now,act:0,card:0,dy:[],d1:0,d2:0,n:0,ok:0,ag:0,fast:0,ts:0,tn:0,v:0,cs:0,ds:0}}
+    function bucket(sid){return Q[sid]||(Q[sid]={sid:sid,snap:null,cards:[],dones:[]})}
+    function saveQ(){store.set(K_Q,Q)}
+    function saveT(){store.set(K_S,T)}
+    function snapNow(){
+      if(!T) return;
+      T.v++;
+      bucket(T.sid).snap={v:T.v,st:T.st,en:T.la,act:Math.round(T.act/1000),card:Math.round(T.card/1000),dy:T.dy.slice(),
+        d1:T.d1,d2:T.d2,n:T.n,ok:T.ok,ag:T.ag,fast:T.fast,ts:Math.round(T.ts*10)/10,tn:T.tn};
+      dirty=false; saveQ(); saveT();
+    }
+    function hhmm(ms){var d=new Date(ms);return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
+    function setState(s,msg){
+      state=s; if(msg) lastErr=msg;
+      var el=document.getElementById('trkDot'); if(el) el.dataset.s=s;
+    }
+    function payload(){
+      var bs=[]; Object.keys(Q).forEach(function(k){var b=Q[k]; if(b.snap||b.cards.length||b.dones.length) bs.push(b)});
+      return bs.length?{tok:TRACK_TOKEN,dev:dev,b:bs}:null;
+    }
+    function prune(ack){
+      Object.keys(ack).forEach(function(sid){
+        var a=ack[sid], b=Q[sid]; if(!b) return;
+        b.cards=b.cards.filter(function(c){return c.seq>a.cs});
+        b.dones=b.dones.filter(function(d){return d.seq>a.ds});
+        if(b.snap&&b.snap.v<=a.v) b.snap=null;
+        if(!b.snap&&!b.cards.length&&!b.dones.length&&(!T||T.sid!==sid)) delete Q[sid];
+      });
+      saveQ();
+    }
+    function flush(beacon){
+      if(!on) return;
+      if(T&&dirty) snapNow();
+      var p=payload(); if(!p) return;
+      lastFlush=Date.now();
+      var body=JSON.stringify(p);
+      if(beacon){
+        try{ if(navigator.sendBeacon) navigator.sendBeacon(TRACK_URL,new Blob([body],{type:'text/plain;charset=UTF-8'})) }catch(e){}
+        return;
+      }
+      if(inflight) return;
+      inflight=true; setState('wait');
+      var ctl=window.AbortController?new AbortController():null, to=setTimeout(function(){if(ctl)ctl.abort()},20000);
+      fetch(TRACK_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:body,
+          signal:ctl?ctl.signal:undefined,credentials:'omit',redirect:'follow'})
+        .then(function(r){return r.json()})
+        .then(function(res){
+          if(!res||!res.ok) throw new Error((res&&res.err)||'응답 오류');
+          prune(res.ack||{}); lastOk=Date.now(); setState('ok');
+        })
+        .catch(function(e){setState('err',String((e&&e.message)||e))})
+        .then(function(){clearTimeout(to); inflight=false});
+    }
+    function later(ms){clearTimeout(timer); timer=setTimeout(function(){flush()},ms)}
+    function ping(){
+      if(!on||!window.fetch) return;
+      fetch(TRACK_URL+(TRACK_URL.indexOf('?')<0?'?':'&')+'ping=1',{credentials:'omit',redirect:'follow'})
+        .then(function(r){return r.json()})
+        .then(function(res){ if(res&&res.ok){lastOk=Date.now(); setState('ok')} else throw new Error('응답 오류') })
+        .catch(function(e){setState('err',String((e&&e.message)||e))});
+    }
+    function touch(){
+      if(!on) return;
+      var now=Date.now();
+      if(!T||now-T.la>GAP){ if(T){dirty=true; snapNow()} T=fresh(now); dirty=true; saveT(); }
+      lastInt=now;
+    }
+    function tick(){
+      var now=Date.now(), dt=now-lastTick; lastTick=now;
+      if(!on) return;
+      if(T&&document.visibilityState==='visible'&&now-lastInt<=IDLE){
+        var add=Math.min(dt,2000); T.act+=add; if(S.view==='study') T.card+=add; T.la=now; dirty=true;
+      }
+      if(++ticks%10===0&&T) saveT();
+      if(now-lastFlush>=30000&&(dirty||payload())) flush();
+    }
+    if(on){
+      var old=store.get(K_S,null);
+      if(old){ T=old; if(Date.now()-T.la>GAP){dirty=true; snapNow(); T=null; store.set(K_S,null)} }
+      ['pointerdown','keydown'].forEach(function(t){document.addEventListener(t,touch,true)});
+      document.addEventListener('scroll',touch,true);
+      document.addEventListener('visibilitychange',function(){
+        if(document.visibilityState==='hidden'){ if(T) saveT(); flush(true) } else lastTick=Date.now();
+      });
+      window.addEventListener('pagehide',function(){ if(T) saveT(); flush(true) });
+      window.addEventListener('online',function(){flush()});
+      setInterval(tick,1000);
+      setTimeout(function(){ping(); flush()},1200);
+    }
+    return {
+      shown:function(){ if(T) {cs0=T.act; think=0} },
+      roundStart:function(){ if(T) rd0=T.act },
+      reveal:function(){ if(T){think=T.act-cs0; ra0=T.act} },
+      grade:function(ok,i){
+        if(!T) return;
+        var w=dayWords()[i], th=Math.round(think/100)/10, lk=Math.round((T.act-ra0)/100)/10;
+        bucket(T.sid).cards.push({seq:++T.cs,ts:Date.now(),d:S.day,no:(S.day-1)*40+i+1,w:w.w,m:S.mode,th:th,lk:lk,r:ok?1:0,rd:S.round});
+        T.n++; if(ok) T.ok++; else T.ag++; if(th<1) T.fast++; T.ts+=th; T.tn++;
+        if(T.dy.indexOf(S.day)<0){T.dy.push(S.day); T.dy.sort(function(a,b){return a-b})}
+        T.d1=T.dy[0]; T.d2=T.dy[T.dy.length-1];
+        dirty=true; saveQ(); saveT(); later(2500);
+      },
+      done:function(){
+        if(!T) return;
+        var mw=Array.from(S.everMissed).map(function(k){return dayWords()[k].w});
+        bucket(T.sid).dones.push({seq:++T.ds,ts:Date.now(),d:S.day,m:S.mode,rd:S.round,n:S.total,el:Math.round((T.act-rd0)/6000)/10,mw:mw});
+        dirty=true; saveQ(); saveT(); later(1500);
+      },
+      say:function(){
+        var m;
+        if(state==='off') m='학습 기록이 꺼져 있어요. (기록 주소가 설정되지 않았어요)';
+        else if(state==='ok') m='공부한 시간과 DAY가 부모님 시트에 기록되고 있어요'+(lastOk?' · 마지막 확인 '+hhmm(lastOk):'');
+        else if(state==='wait') m='기록 서버와 연결하는 중이에요…';
+        else m='기록 전송이 안 됐어요. 인터넷이 연결되면 자동으로 다시 보내요. ('+lastErr+')';
+        var el=$('#toast'); el.innerHTML='<span>'+esc(m)+'</span>'; el.classList.add('info'); el.hidden=false;
+        setTimeout(function(){ if(el.classList.contains('info')) {el.hidden=true; el.classList.remove('info')} },5000);
+      }
+    };
+  })();
+
   /* ---------- actions ---------- */
   function reveal(){
     if(S.view!=='study'||S.revealed) return;
-    S.revealed=true; viewStudy();
+    S.revealed=true; TRK.reveal(); viewStudy();
     var b=main.querySelector('.answer .speak');
     if(S.auto&&b) say(dayWords()[S.queue[0]].w,b);
   }
   function grade(ok){
     if(S.view!=='study'||!S.revealed) return;
     var i=S.queue.shift();
+    TRK.grade(ok,i);
     if(ok){
       S.known++;
     }else{
@@ -2434,6 +2569,7 @@ fluctuation|ˌflʌktʃuˈeɪʃən|변동, 오르내림, 요동
     S.revealed=false;
     if(!S.queue.length){
       S.firstMissCount=S.everMissed.size;
+      TRK.done();
       S.view='done';
       if(S.round===1){doneDays[S.day]=1; store.set('wm_done2',doneDays)}
     }
@@ -2455,6 +2591,7 @@ fluctuation|ˌflʌktʃuˈeɪʃən|변동, 오르내림, 요동
     else if(a==='again') grade(false);
     else if(a==='known') grade(true);
     else if(a==='speak') say(t.dataset.say,t);
+    else if(a==='trk') TRK.say();
     else if(a==='exit') goDay(S.day);
     else if(a==='restart') startMode(S.mode);
     else if(a==='nextday') goDay(S.day+1);
